@@ -1,20 +1,34 @@
-# NC-s
+<a href="https://nc-s.github.io/"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/harbour.svg" alt="NC-s · Full-stack developer in Hong Kong. Open the interactive Victoria Harbour skyline."></a>
 
-I build interactive dashboards with Python and TypeScript. My projects follow latency spikes in a trading system, compare what airline passengers are saying, and map traffic collisions on New York City streets.
+[Portfolio](https://nc-s.github.io/) · [Harbour Lab](https://nc-s.github.io/#lab) · [繁體中文](https://github.com/NC-s/NC-s/blob/profile/README.zh-Hant.md)
 
-[繁體中文](https://github.com/NC-s/NC-s/blob/profile/README.zh-Hant.md)
+I build booking systems and mobile apps for teams working across multiple locations. My work spans the SQL behind a reservation and the React Native screen staff use to update it.
 
-## Trading system telemetry
+**Mobile** · TypeScript, React Native, Node.js, PostgreSQL  
+**Web** · PHP, Laravel, Vue, SQL Server
 
-[![Twelve simulated latency samples over 55 minutes, with a peak of 15.13 milliseconds at 14:14.](https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/latency.png)](https://github.com/NC-s/Full-Stack-Website-with-Vue-React-and-D3.js-or-Chart.js)
+## Harbour Lab
 
-A Python generator simulates activity across four trading services. An Express API serves the samples to a Vue dashboard, where you can follow latency over time and compare throughput by service.
+Five browser experiments in colour, motion and typography. The skyline above is drawn in JavaScript.
 
-[Run the dashboard](https://github.com/NC-s/Full-Stack-Website-with-Vue-React-and-D3.js-or-Chart.js#getting-started) · [Read the data pipeline](https://github.com/NC-s/Full-Stack-Website-with-Vue-React-and-D3.js-or-Chart.js/blob/main/server/data_pipeline.py) · [View the plotted sample](https://github.com/NC-s/Full-Stack-Website-with-Vue-React-and-D3.js-or-Chart.js/blob/e734b8268ec5f99879f708d8fed16faa0cc78f03/server/data/metrics.json)
+<p>
+  <a href="https://nc-s.github.io/colour.html"><img width="19%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/colour.svg" alt="Colour Index"></a>
+  <a href="https://nc-s.github.io/motion.html"><img width="19%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/motion.svg" alt="Motion Studies"></a>
+  <a href="https://nc-s.github.io/rain.html"><img width="19%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/rain.png" alt="Harbour Rain"></a>
+  <a href="https://nc-s.github.io/material.html"><img width="19%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/material.svg" alt="Material Studies"></a>
+  <a href="https://nc-s.github.io/type.html"><img width="19%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/type.svg" alt="Dot Foundry"></a>
+</p>
 
-## More projects
+- [Colour Index](https://nc-s.github.io/colour.html) — Compare 50 shades, check contrast and copy CSS variables.
+- [Motion Studies](https://nc-s.github.io/motion.html) — Try 16 interactions, from a springy switch to a magnetic dot grid.
+- [Harbour Rain](https://nc-s.github.io/rain.html) — Turn the skyline into a dot matrix, change the wind and listen to the rain.
+- [Material Studies](https://nc-s.github.io/material.html) — See how a focus timer changes with glass, paper, opal and contour lines.
+- [Dot Foundry](https://nc-s.github.io/type.html) — Turn a line of text into a moving dot poster and export a PNG.
 
-| Project | What you can explore |
-| --- | --- |
-| [Airline sentiment](https://github.com/NC-s/Streamlit-Python-02) | Compare positive and negative tweets by airline, then pick an hour to see where passengers posted. [Dashboard screenshot](https://github.com/NC-s/Streamlit-Python-02/blob/main/pic/example_1.png) |
-| [NYC traffic collisions](https://github.com/NC-s/Streamlit-Python-01) | Filter crashes by the number of people injured, or pick an hour to explore collisions on a map. [Streamlit app code](https://github.com/NC-s/Streamlit-Python-01/blob/main/app.py) |
+[Explore the source](https://github.com/NC-s/NC-s.github.io) · [Skyline renderer](https://github.com/NC-s/NC-s.github.io/blob/main/harbour.js) · [Rain and audio](https://github.com/NC-s/NC-s.github.io/blob/main/rain.js)
+
+## Data visualisation
+
+[Trading telemetry](https://github.com/NC-s/Full-Stack-Website-with-Vue-React-and-D3.js-or-Chart.js) follows latency and throughput across four simulated services. Python generates the samples, Express serves them and Vue plots the results.
+
+Two smaller Streamlit projects explore [airline sentiment](https://github.com/NC-s/Streamlit-Python-02) and [traffic collisions in New York City](https://github.com/NC-s/Streamlit-Python-01).
