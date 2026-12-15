@@ -1,12 +1,12 @@
-<a href="https://nc-s.github.io/"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/harbour.svg" alt="NC-s · 香港全端開發者。點擊進入維港夜景互動版。"></a>
+<a href="https://nc-s.github.io/"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/harbour.svg" alt="NC-s · 香港系統分析程式員。點擊進入維港夜景互動版。"></a>
 
-[個人網站](https://nc-s.github.io/) · [互動實驗室](https://nc-s.github.io/#lab) · [English](https://github.com/NC-s/NC-s)
+<a href="https://github.com/NC-s/NC-s"><img align="right" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/lang-en.svg" width="99" alt="English"></a>
+<a href="https://nc-s.github.io/#about"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-dark.svg">
+  <img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-light.svg" width="158" alt="關於我">
+</picture></a>
 
-我在香港開發**手機預約 App 和零售系統**，日常的程式碼大多放在私人儲存庫。
-
-有個預約日曆原本要逐一查詢每位顧問的空檔。我把 **6 次 API 請求合併成 1 次**。驗收測試中，回傳的 JSON **縮小了 98.7%**，六位顧問各自最早可預約的時段都跟原來一致。
-
-下班後，我用 **Rust** 寫遊戲邏輯，研究 Blender **3D 角色建模**，也用程式讓[維港下起雨](https://nc-s.github.io/rain.html)。
+我在香港任職**系統分析程式員**，具備全端開發經驗。從手機和電腦的前端介面，到後端服務、資料庫及雲端基礎設施，我都參與設計和實作。
 
 <picture>
   <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-zh-mobile.svg">
