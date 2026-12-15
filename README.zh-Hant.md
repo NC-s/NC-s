@@ -2,14 +2,32 @@
 
 [個人網站](https://nc-s.github.io/) · [互動實驗室](https://nc-s.github.io/#lab) · [English](https://github.com/NC-s/NC-s)
 
-我在香港開發多分店使用的預約系統和手機應用。從儲存預約資料的 SQL，到店員用來查看和更改預約的 React Native 畫面，我都有參與。
+我在香港開發**手機預約 App 和零售系統**，日常的程式碼大多放在私人儲存庫。
 
-**手機應用** · TypeScript、React Native、Node.js、PostgreSQL  
-**網頁系統** · PHP、Laravel、Vue、SQL Server
+有個預約日曆原本要逐一查詢每位顧問的空檔。我把 **6 次 API 請求合併成 1 次**。驗收測試中，回傳的 JSON **縮小了 98.7%**，六位顧問各自最早可預約的時段都跟原來一致。
+
+下班後，我用 **Rust** 寫遊戲邏輯，研究 Blender **3D 角色建模**，也用程式讓[維港下起雨](https://nc-s.github.io/rain.html)。
+
+<picture>
+  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-zh-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-zh.svg" alt="開發與創作工具 · Codex, Cursor, Claude Code, VS Code, n8n, Python, React Native, Expo, TypeScript, Expo Router, Xcode Simulator, React, Vue, Node.js, FastAPI, PHP, Laravel, CodeIgniter, SQL Server, PostgreSQL, MySQL, AWS, Docker, Playwright, Blender, Live2D, VTube Studio, ComfyUI, OpenPose, Figma, Rust, C++, Raspberry Pi, LoRa, Sigfox, AVR and ARM">
+</picture>
+
+<details>
+<summary><strong>展開看實作經驗</strong> · 從掃碼簽到到會說日語的虛擬角色</summary>
+
+- **流動應用** · 用 TypeScript、React Native、Expo 和 Expo Router 開發中英文預約 App。加入掃碼簽到功能，在 Android 真機驗證日曆同步，透過 Google Play 發布內測版，並用 iOS 模擬器測試操作流程。
+- **零售系統** · 用 PHP、Laravel、CodeIgniter 和 Vue 開發業務功能。我設計的採購單流程會阻止重複提交，改單後必須重新審批。庫存調整和重試則用 SQL Server 做回歸測試。
+- **開發工具** · 用 Codex、Cursor 和 Claude Code 追查程式流程、拆分改動和補回歸測試。日常也用 VS Code、GitHub、GitLab、Playwright、Jira 和 Figma。
+- **雲端與整合** · 把 Node.js API 部署到 EC2，連接 Amazon RDS 上的 PostgreSQL。也曾整合 Google Calendar、Microsoft Graph、FCM 和 Expo 推送通知。
+- **角色與語音** · 在 Docker 運行 VOICEVOX，讓虛擬助理用日語對話，再用 VTube Studio 驅動 Live2D 角色。我也在研究 Blender 骨架綁定，以及 ComfyUI、ControlNet 和 OpenPose 的姿勢控制。
+- **硬件與地圖** · 用 Sigfox、LoRa 和 Raspberry Pi 製作定位系統，將座標寫入 MySQL 和 MariaDB，再用 Google Maps 顯示位置變化。
+
+</details>
 
 ## Harbour Lab 互動實驗室
 
-這五個小實驗都可以在瀏覽器直接試玩。上面的維港夜景也是用 JavaScript 畫的。
+頁首的維港夜景從一張 800 × 340 的畫布開始。點選下面的預覽圖，試玩色彩、動態、字體和聲音。
 
 <p>
   <a href="https://nc-s.github.io/colour.html"><img width="19%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/colour.svg" alt="Colour Index"></a>

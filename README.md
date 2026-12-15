@@ -2,14 +2,32 @@
 
 [Portfolio](https://nc-s.github.io/) · [Harbour Lab](https://nc-s.github.io/#lab) · [繁體中文](https://github.com/NC-s/NC-s/blob/profile/README.zh-Hant.md)
 
-I build booking systems and mobile apps for teams working across multiple locations. My work spans the SQL behind a reservation and the React Native screen staff use to update it.
+I build **mobile booking apps and retail systems** in Hong Kong. Most of that work lives in private repositories.
 
-**Mobile** · TypeScript, React Native, Node.js, PostgreSQL  
-**Web** · PHP, Laravel, Vue, SQL Server
+One booking calendar used to fetch availability separately for each consultant. I cut **6 API calls to 1**. In acceptance testing, the JSON response was **98.7% smaller** and the first available slot stayed the same for all six consultants.
+
+After hours, I write game logic in **Rust**, explore **3D character modelling** in Blender and [make it rain over Victoria Harbour](https://nc-s.github.io/rain.html).
+
+<picture>
+  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools.svg" alt="My toolkit · Codex, Cursor, Claude Code, VS Code, n8n, Python, React Native, Expo, TypeScript, Expo Router, Xcode Simulator, React, Vue, Node.js, FastAPI, PHP, Laravel, CodeIgniter, SQL Server, PostgreSQL, MySQL, AWS, Docker, Playwright, Blender, Live2D, VTube Studio, ComfyUI, OpenPose, Figma, Rust, C++, Raspberry Pi, LoRa, Sigfox, AVR and ARM">
+</picture>
+
+<details>
+<summary><strong>Inside my toolkit</strong> · From QR check-in to talking avatars</summary>
+
+- **Mobile** · I built a bilingual React Native app with TypeScript, Expo and Expo Router. I added QR check-in, tested calendar sync on Android, distributed internal builds through Google Play and used the iOS Simulator for iPhone workflows.
+- **Retail and data** · I work on PHP, Laravel, CodeIgniter and Vue applications. For a purchase order workflow, I made edits trigger a fresh review and prevented duplicate submissions. I check stock changes and retries with SQL Server regression tests.
+- **Development** · I use Codex, Cursor and Claude Code to follow unfamiliar code paths, split changes into small diffs and write regression tests. My day-to-day tools include VS Code, GitHub, GitLab, Playwright, Jira and Figma.
+- **Cloud and integrations** · I deployed a Node.js API on EC2 with PostgreSQL on Amazon RDS. Other integrations include Google Calendar, Microsoft Graph, FCM and Expo push notifications.
+- **Characters and voice** · I connected a Japanese-speaking assistant to VOICEVOX in Docker and animated a Live2D character in VTube Studio. I also explore Blender rigging and pose control with ComfyUI, ControlNet and OpenPose.
+- **Hardware and maps** · I built a location tracker using Sigfox, LoRa and a Raspberry Pi. It recorded positions in MySQL and MariaDB and plotted updates on Google Maps.
+
+</details>
 
 ## Harbour Lab
 
-Five browser experiments in colour, motion and typography. The skyline above is drawn in JavaScript.
+The skyline above started as an 800 × 340 canvas. Pick a scene below to play with colour, motion, type or sound.
 
 <p>
   <a href="https://nc-s.github.io/colour.html"><img width="19%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/colour.svg" alt="Colour Index"></a>
