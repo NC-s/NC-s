@@ -1,20 +1,20 @@
-<a href="https://nc-s.github.io/"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/harbour.svg" alt="NC-s · Analyst Programmer in Hong Kong. Open the interactive Victoria Harbour skyline."></a>
+<a href="https://nc-s.github.io/"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/harbour.svg?v=2" alt="NC-s · Analyst Programmer in Hong Kong. Open the interactive Victoria Harbour skyline."></a>
 
-<a href="https://github.com/NC-s/NC-s/blob/profile/README.zh-Hant.md"><img align="right" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/lang-zh.svg" width="99" alt="繁體中文"></a>
-<a href="https://nc-s.github.io/#about"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-dark.svg">
-  <img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-light.svg" width="158" alt="About me">
-</picture></a>
+<h2>
+  <a href="https://github.com/NC-s/NC-s/blob/profile/README.zh-Hant.md"><img align="right" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/lang-zh.svg" width="99" alt="繁體中文"></a>
+  <a href="https://nc-s.github.io/#about"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-dark.svg" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-light.svg" width="173" alt="About me"></picture></a>
+</h2>
 
-I’m an **Analyst Programmer** based in Hong Kong. My work spans the full stack, from mobile and desktop interfaces to back-end services, databases and cloud infrastructure.
+I’m an **Analyst Programmer** based in Hong Kong.
 
-<picture>
-  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-mobile.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools.svg" alt="My toolkit · Codex, Cursor, Claude Code, VS Code, n8n, Python, React Native, Expo, TypeScript, Expo Router, Xcode Simulator, React, Vue, Node.js, FastAPI, PHP, Laravel, CodeIgniter, SQL Server, PostgreSQL, MySQL, AWS, Docker, Playwright, Blender, Live2D, VTube Studio, ComfyUI, OpenPose, Figma, Rust, C++, Raspberry Pi, LoRa, Sigfox, AVR and ARM">
-</picture>
+I work across the full stack, from designing mobile and desktop interfaces to building back-end APIs and deploying services in the cloud.
+
+<p>
+  <a href="https://nc-s.github.io/#about"><picture>  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-mobile.svg?v=2" />  <img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools.svg?v=2" alt="My toolkit · Codex, Cursor, Claude Code, VS Code, n8n, Python, React Native, Expo, TypeScript, Expo Router, Xcode Simulator, React, Vue, Node.js, FastAPI, PHP, Laravel, CodeIgniter, SQL Server, PostgreSQL, MySQL, AWS, Docker, Playwright, Blender, Live2D, VTube Studio, ComfyUI, OpenPose, Figma, Rust, C++, Raspberry Pi, LoRa, Sigfox, AVR and ARM"></picture></a>
+</p>
 
 <details>
-<summary><strong>Inside my toolkit</strong> · From QR check-in to talking avatars</summary>
+<summary><strong>How I use these tools</strong></summary>
 
 - **Mobile** · I built a bilingual React Native app with TypeScript, Expo and Expo Router. I added QR check-in, tested calendar sync on Android, distributed internal builds through Google Play and used the iOS Simulator for iPhone workflows.
 - **Retail and data** · I work on PHP, Laravel, CodeIgniter and Vue applications. For a purchase order workflow, I made edits trigger a fresh review and prevented duplicate submissions. I check stock changes and retries with SQL Server regression tests.
@@ -25,9 +25,11 @@ I’m an **Analyst Programmer** based in Hong Kong. My work spans the full stack
 
 </details>
 
-## Harbour Lab
+<h2>
+  <a href="https://nc-s.github.io/#lab"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/lab-dark.svg" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/lab-light.svg" width="208" alt="Harbour Lab"></picture></a>
+</h2>
 
-The skyline above started as an 800 × 340 canvas. Pick a scene below to play with colour, motion, type or sound.
+Five interactive experiments in colour, motion, sound and typography.
 
 <p>
   <a href="https://nc-s.github.io/colour.html"><img width="19%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/colour.svg" alt="Colour Index"></a>
@@ -38,14 +40,20 @@ The skyline above started as an 800 × 340 canvas. Pick a scene below to play wi
 </p>
 
 - [Colour Index](https://nc-s.github.io/colour.html) — Compare 50 shades, check contrast and copy CSS variables.
+
 - [Motion Studies](https://nc-s.github.io/motion.html) — Try 16 interactions, from a springy switch to a magnetic dot grid.
+
 - [Harbour Rain](https://nc-s.github.io/rain.html) — Turn the skyline into a dot matrix, change the wind and listen to the rain.
+
 - [Material Studies](https://nc-s.github.io/material.html) — See how a focus timer changes with glass, paper, opal and contour lines.
+
 - [Dot Foundry](https://nc-s.github.io/type.html) — Turn a line of text into a moving dot poster and export a PNG.
 
 [Explore the source](https://github.com/NC-s/NC-s.github.io) · [Skyline renderer](https://github.com/NC-s/NC-s.github.io/blob/main/harbour.js) · [Rain and audio](https://github.com/NC-s/NC-s.github.io/blob/main/rain.js)
 
-## Data visualisation
+<h2>
+  <a href="https://nc-s.github.io/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/projects-dark.svg" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/projects-light.svg" width="239" alt="Data projects"></picture></a>
+</h2>
 
 [Trading telemetry](https://github.com/NC-s/Full-Stack-Website-with-Vue-React-and-D3.js-or-Chart.js) follows latency and throughput across four simulated services. Python generates the samples, Express serves them and Vue plots the results.
 
