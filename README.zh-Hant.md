@@ -5,9 +5,9 @@
   <a href="https://nc-s.github.io/?lang=zh-Hant#about"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-light.svg?v=2" width="173" alt="關於我"></picture></a>
 </h2>
 
-我在香港任職**系統分析程式員**，為零售團隊設計及開發中英雙語手機應用及網頁系統，串連預約、訂單和庫存管理。
+我在香港任職**系統分析程式員**，專注手機應用與網頁系統的全端開發。
 
-我和前線及後勤同事一起梳理業務規則，再設計介面、API 和資料庫。我也負責 ERP 與 CRM 整合、自動化測試和 AWS 部署。
+近期項目涵蓋中英雙語應用程式、業務流程自動化，以及 ERP 與 CRM 整合。工作範圍由需求分析、API 和資料庫設計，一直到自動化測試及 AWS 部署。
 
 <h2><a href="https://nc-s.github.io/?lang=zh-Hant#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-light.svg?v=2" width="317" alt="精選工程作品"></picture></a>
 </h2>

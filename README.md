@@ -5,16 +5,16 @@
   <a href="https://nc-s.github.io/?lang=en#about"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-light.svg?v=2" width="173" alt="About Me"></picture></a>
 </h2>
 
-I’m an **Analyst Programmer** based in Hong Kong. I build bilingual mobile and web apps that help retail teams manage bookings, orders and inventory.
+I’m an **Analyst Programmer** based in Hong Kong, specialising in full-stack development for mobile and web.
 
-I work with store and operations teams to turn day-to-day business rules into interfaces, APIs and database designs. I also integrate ERP and CRM systems, write automated tests and deploy services on AWS.
+Recent projects include bilingual apps, workflow automation and integrations with ERP and CRM systems. I help teams define requirements, design APIs and databases, write automated tests and deploy services on AWS.
 
 <h2><a href="https://nc-s.github.io/?lang=en#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-light.svg?v=2" width="317" alt="Featured Projects"></picture></a>
 </h2>
 
 ### [System Observatory](https://nc-s.github.io/system-observatory/?lang=en)
 
-Trace a slow request through six simulated services. Compare P50, P95 and P99, then replay the incident to see when the gateway recovered.
+A successful request can still be slow. Inspect individual spans, compare P50, P95 and P99 across six simulated services, and replay the incident to see when the gateway recovered.
 
 <p><a href="https://nc-s.github.io/system-observatory/?lang=en#waterfall" target="_blank" rel="noopener noreferrer"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/observatory.svg" alt="System Observatory · Map of six simulated services and their response times"></a></p>
 
@@ -51,25 +51,25 @@ Take a mechanical key switch apart in a software renderer. Isolate a part, cut a
 <details>
 <summary><strong>Professional work</strong></summary>
 
-- [**Mobile**](https://nc-s.github.io/?lang=en#skill-mobile) · I build bilingual apps with React Native, TypeScript, Expo and Expo Router, and distribute test builds through Google Play.
-- [**Web**](https://nc-s.github.io/?lang=en#skill-web) and [**data**](https://nc-s.github.io/?lang=en#skill-data) · I build web applications with Vue, PHP, Laravel and CodeIgniter. I write SQL Server stored procedures and regression tests to check data integrity.
-- [**Cloud**](https://nc-s.github.io/?lang=en#skill-cloud) and [**integrations**](https://nc-s.github.io/?lang=en#skill-backend) · I work with AWS EC2, RDS and KMS. I’ve also integrated Google Calendar, Microsoft Graph, FCM and Expo push notifications.
-- [**Testing & QA**](https://nc-s.github.io/?lang=en#skill-testing) · I use Playwright for browser tests and check app layouts on Android devices and in the iOS Simulator.
+- [**Mobile**](https://nc-s.github.io/?lang=en#skill-mobile) · Bilingual apps with React Native, TypeScript, Expo and Expo Router. Android builds go to testers through Google Play internal testing.
+- [**Web**](https://nc-s.github.io/?lang=en#skill-web) and [**data**](https://nc-s.github.io/?lang=en#skill-data) · Vue and PHP applications for purchasing, invoicing and inventory, backed by Laravel and CodeIgniter. SQL Server stored procedures enforce business rules, with regression tests covering changes to stock records.
+- [**Cloud**](https://nc-s.github.io/?lang=en#skill-cloud) and [**integrations**](https://nc-s.github.io/?lang=en#skill-backend) · Node.js APIs on Amazon EC2, PostgreSQL on Amazon RDS and key management with AWS KMS. Integrations include Google Calendar, Microsoft Graph, FCM and Expo push notifications.
+- [**Testing & QA**](https://nc-s.github.io/?lang=en#skill-testing) · Playwright tests cover browser workflows. Mobile layout checks run on Android devices and in the iOS Simulator.
 
 </details>
 
 <details>
 <summary><strong>Development tools</strong></summary>
 
-- [**Development**](https://nc-s.github.io/?lang=en#skill-ai) · I use Codex, Cursor and Claude Code to follow unfamiliar code paths, split changes into small diffs and write regression tests. My day-to-day tools include VS Code, GitHub, GitLab, Playwright, Jira and Figma.
+- [**Development**](https://nc-s.github.io/?lang=en#skill-ai) · Codex, Cursor and Claude Code help me trace unfamiliar code paths, review small changes and draft regression tests. Other tools include VS Code, GitHub, GitLab, Playwright, Jira and Figma.
 
 </details>
 
 <details>
 <summary><strong>Personal research</strong></summary>
 
-- [**Characters and voice**](https://nc-s.github.io/?lang=en#skill-model) · I connected a Japanese-speaking assistant to VOICEVOX in Docker and animated a Live2D character in VTube Studio. I also explore Blender rigging and pose control with ComfyUI, ControlNet and OpenPose.
-- [**Hardware and maps**](https://nc-s.github.io/?lang=en#skill-systems) · I built a location tracker using Sigfox, LoRa and a Raspberry Pi. It recorded positions in MySQL and MariaDB and plotted updates on Google Maps.
+- [**Characters and voice**](https://nc-s.github.io/?lang=en#skill-model) · A Japanese-speaking assistant combines VOICEVOX running in Docker with a Live2D character in VTube Studio. Other experiments cover rigging in Blender and pose control with ComfyUI, ControlNet and OpenPose.
+- [**Hardware and maps**](https://nc-s.github.io/?lang=en#skill-systems) · A location tracker built with a Raspberry Pi, Sigfox and LoRa records coordinates in MySQL and MariaDB and plots live updates on Google Maps.
 
 </details>
 
