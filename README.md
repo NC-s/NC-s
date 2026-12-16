@@ -1,10 +1,12 @@
-<a href="https://nc-s.github.io/"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/harbour.svg" alt="NC-s · Full-stack developer in Hong Kong. Open the interactive Victoria Harbour skyline."></a>
+<a href="https://nc-s.github.io/"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/harbour.svg" alt="NC-s · Analyst Programmer in Hong Kong. Open the interactive Victoria Harbour skyline."></a>
 
-[Portfolio](https://nc-s.github.io/) · [Harbour Lab](https://nc-s.github.io/#lab) · [繁體中文](https://github.com/NC-s/NC-s/blob/profile/README.zh-Hant.md)
+<a href="https://github.com/NC-s/NC-s/blob/profile/README.zh-Hant.md"><img align="right" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/lang-zh.svg" width="99" alt="繁體中文"></a>
+<a href="https://nc-s.github.io/#about"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-dark.svg">
+  <img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-light.svg" width="158" alt="About me">
+</picture></a>
 
-I build **mobile booking apps and retail systems** in Hong Kong. Most of that work lives in private repositories.
-
-After hours, I write game logic in **Rust**, explore **3D character modelling** in Blender and [make it rain over Victoria Harbour](https://nc-s.github.io/rain.html).
+I’m an **Analyst Programmer** based in Hong Kong. My work spans the full stack, from mobile and desktop interfaces to back-end services, databases and cloud infrastructure.
 
 <picture>
   <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-mobile.svg">
