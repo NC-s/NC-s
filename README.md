@@ -5,32 +5,41 @@
   <a href="https://nc-s.github.io/?lang=en#about"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-light.svg?v=2" width="173" alt="About Me"></picture></a>
 </h2>
 
-I’m a Hong Kong–based **Analyst Programmer**. I work with retail teams to understand how they manage bookings, orders and stock, then build the mobile apps and desktop web interfaces they use every day.
+I’m an **Analyst Programmer** based in Hong Kong. I build bilingual mobile and web apps that help retail teams manage bookings, orders and inventory.
 
-My work spans bilingual app development, ERP and CRM integration, database design, automated testing and deployment on AWS.
+I work with store and operations teams to turn day-to-day business rules into interfaces, APIs and database designs. I also integrate ERP and CRM systems, write automated tests and deploy services on AWS.
 
 <h2><a href="https://nc-s.github.io/?lang=en#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-light.svg?v=2" width="317" alt="Featured Projects"></picture></a>
 </h2>
 
 ### [System Observatory](https://nc-s.github.io/system-observatory/?lang=en)
 
-Find the cause of a slow request in a six-service simulation and replay the recovery after a rollback.
+Trace a slow request through six simulated services. Compare P50, P95 and P99, then replay the incident to see when the gateway recovered.
 
-<p><a href="https://nc-s.github.io/system-observatory/?lang=en" target="_blank" rel="noopener noreferrer"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/observatory.svg" alt="System Observatory · Map of six simulated services and their response times"></a></p>
+<p><a href="https://nc-s.github.io/system-observatory/?lang=en#waterfall" target="_blank" rel="noopener noreferrer"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/observatory.svg" alt="System Observatory · Map of six simulated services and their response times"></a></p>
 
-[Live Demo](https://nc-s.github.io/system-observatory/?lang=en) · [Guided tour](https://nc-s.github.io/system-observatory/?lang=en#guide) · [Architecture](https://nc-s.github.io/?lang=en#system-observatory-architecture) · [Engineering Notes](https://nc-s.github.io/?lang=en#system-observatory-notes)
+[Investigate an incident](https://nc-s.github.io/system-observatory/?lang=en#guide) · [Trace waterfall](https://nc-s.github.io/system-observatory/?lang=en#waterfall) · [Architecture](https://nc-s.github.io/?lang=en#system-observatory-architecture) · [Engineering Notes](https://nc-s.github.io/?lang=en#system-observatory-notes)
 
 ### [Booking Engine](https://nc-s.github.io/booking-engine/?lang=en)
 
-Move a booking, race for the same slot or see who gets the next offer when a hold expires.
+Simulate up to eight guests competing for one time slot. Roll back a failed write, retry a request and check the audit log.
 
-[Live Demo](https://nc-s.github.io/booking-engine/?lang=en) · [Architecture](https://nc-s.github.io/?lang=en#booking-engine-architecture) · [Engineering Notes](https://nc-s.github.io/?lang=en#booking-engine-notes)
+[Simulate a booking conflict](https://nc-s.github.io/booking-engine/?lang=en#conflict) · [Data model](https://nc-s.github.io/booking-engine/?lang=en#schema) · [Architecture](https://nc-s.github.io/?lang=en#booking-engine-architecture) · [Engineering Notes](https://nc-s.github.io/?lang=en#booking-engine-notes)
 
 ### [3D Model Viewer](https://nc-s.github.io/model-viewer/?lang=en)
 
-Section a mechanical switch, measure its parts or compare two finishes on a local model.
+Take a mechanical key switch apart in a software renderer. Isolate a part, cut a section or compare two finishes under the same light.
 
-[Live Demo](https://nc-s.github.io/model-viewer/?lang=en) · [Architecture](https://nc-s.github.io/?lang=en#model-viewer-architecture) · [Engineering Notes](https://nc-s.github.io/?lang=en#model-viewer-notes)
+[Explore the assembly](https://nc-s.github.io/model-viewer/?lang=en#assembly) · [Compare materials](https://nc-s.github.io/model-viewer/?lang=en#compare) · [Architecture](https://nc-s.github.io/?lang=en#model-viewer-architecture) · [Engineering Notes](https://nc-s.github.io/?lang=en#model-viewer-notes)
+
+<details>
+<summary><strong>Explore the code and tests</strong></summary>
+
+- [System Observatory](https://github.com/NC-s/NC-s.github.io/blob/main/system-observatory/README.md) · Service map, percentiles and error budgets
+- [Booking Engine](https://github.com/NC-s/NC-s.github.io/blob/main/booking-engine/README.md) · Version checks, transactions and idempotent retries
+- [3D Model Viewer](https://github.com/NC-s/NC-s.github.io/blob/main/model-viewer/README.md) · Geometry, clipping and depth testing
+
+</details>
 
 <h2>
   <a href="https://nc-s.github.io/?lang=en#expertise"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/expertise-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/expertise-light.svg?v=2" width="351" alt="Technical Expertise"></picture></a>
@@ -40,15 +49,27 @@ Section a mechanical switch, measure its parts or compare two finishes on a loca
 </p>
 
 <details>
-<summary><strong>Selected work with these tools</strong></summary>
+<summary><strong>Professional work</strong></summary>
 
 - [**Mobile**](https://nc-s.github.io/?lang=en#skill-mobile) · I build bilingual apps with React Native, TypeScript, Expo and Expo Router, and distribute test builds through Google Play.
 - [**Web**](https://nc-s.github.io/?lang=en#skill-web) and [**data**](https://nc-s.github.io/?lang=en#skill-data) · I build web applications with Vue, PHP, Laravel and CodeIgniter. I write SQL Server stored procedures and regression tests to check data integrity.
-- [**Development**](https://nc-s.github.io/?lang=en#skill-ai) · I use Codex, Cursor and Claude Code to follow unfamiliar code paths, split changes into small diffs and write regression tests. My day-to-day tools include VS Code, GitHub, GitLab, Playwright, Jira and Figma.
 - [**Cloud**](https://nc-s.github.io/?lang=en#skill-cloud) and [**integrations**](https://nc-s.github.io/?lang=en#skill-backend) · I work with AWS EC2, RDS and KMS. I’ve also integrated Google Calendar, Microsoft Graph, FCM and Expo push notifications.
+- [**Testing & QA**](https://nc-s.github.io/?lang=en#skill-testing) · I use Playwright for browser tests and check app layouts on Android devices and in the iOS Simulator.
+
+</details>
+
+<details>
+<summary><strong>Development tools</strong></summary>
+
+- [**Development**](https://nc-s.github.io/?lang=en#skill-ai) · I use Codex, Cursor and Claude Code to follow unfamiliar code paths, split changes into small diffs and write regression tests. My day-to-day tools include VS Code, GitHub, GitLab, Playwright, Jira and Figma.
+
+</details>
+
+<details>
+<summary><strong>Personal research</strong></summary>
+
 - [**Characters and voice**](https://nc-s.github.io/?lang=en#skill-model) · I connected a Japanese-speaking assistant to VOICEVOX in Docker and animated a Live2D character in VTube Studio. I also explore Blender rigging and pose control with ComfyUI, ControlNet and OpenPose.
 - [**Hardware and maps**](https://nc-s.github.io/?lang=en#skill-systems) · I built a location tracker using Sigfox, LoRa and a Raspberry Pi. It recorded positions in MySQL and MariaDB and plotted updates on Google Maps.
-- [**Testing & QA**](https://nc-s.github.io/?lang=en#skill-testing) · I use Playwright for browser tests and check app layouts on Android devices and in the iOS Simulator.
 
 </details>
 
@@ -74,14 +95,14 @@ Eight interactive experiments in graphics, motion, sound and interface design.
 <details>
 <summary><strong>Explore all eight experiments</strong></summary>
 
-- [Harbour Rain](https://nc-s.github.io/rain.html?lang=en) · Watch the ferry cross the harbour as night gives way to dawn.
-- [Shader Lab](https://nc-s.github.io/shader.html?lang=en) · Shape light, fluid patterns and particles with WebGL.
-- [Pixel Studio](https://nc-s.github.io/pixel.html?lang=en) · Turn a local image into pixel art and export an animation.
-- [AI Character Lab](https://nc-s.github.io/voice.html?lang=en) · Chat with Miso, a pixel cat with scripted replies and optional speech.
-- [Palette Studio](https://nc-s.github.io/colour.html?lang=en) · Explore 200 shades and export CSS, Tailwind or JSON.
-- [Motion Studies](https://nc-s.github.io/motion.html?lang=en) · Tune stiffness and damping across 36 interactions.
-- [Design DNA](https://nc-s.github.io/material.html?lang=en) · Compare six visual styles on one running focus timer.
-- [Dot Foundry](https://nc-s.github.io/type.html?lang=en) · Animate a line of type and save it as a poster.
+- [Harbour Rain](https://nc-s.github.io/rain.html?lang=en) · Watch the ferry in mist or rain, from night to dawn and blue hour.
+- [Shader Lab](https://nc-s.github.io/shader.html?lang=en) · Edit GLSL, tune the shader and follow the frame rate.
+- [Pixel Studio](https://nc-s.github.io/pixel.html?lang=en) · Draw on layers and export a GIF or a 24-frame sprite sheet.
+- [AI Character Lab](https://nc-s.github.io/voice.html?lang=en) · Chat with Miso, try different expressions and tune device speech.
+- [Palette Studio](https://nc-s.github.io/colour.html?lang=en) · Extract a palette from a photo and preview colour vision differences.
+- [Motion Studies](https://nc-s.github.io/motion.html?lang=en) · Tune 36 interactions and export spring animations.
+- [Design DNA](https://nc-s.github.io/material.html?lang=en) · Compare six visual styles and export a DESIGN.md.
+- [Dot Foundry](https://nc-s.github.io/type.html?lang=en) · Animate dot lettering and export a GIF, SVG or transparent PNG.
 
 [Explore the source](https://github.com/NC-s/NC-s.github.io) · [Skyline renderer](https://github.com/NC-s/NC-s.github.io/blob/main/harbour.js) · [Rain and audio](https://github.com/NC-s/NC-s.github.io/blob/main/rain.js)
 
