@@ -1,17 +1,17 @@
-<a href="https://nc-s.github.io/"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/harbour.svg" alt="NC-s · 香港系統分析程式員。點擊進入維港夜景互動版。"></a>
+<a href="https://nc-s.github.io/"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/harbour.svg?v=2" alt="NC-s · 香港系統分析程式員。點擊進入維港夜景互動版。"></a>
 
-<a href="https://github.com/NC-s/NC-s"><img align="right" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/lang-en.svg" width="99" alt="English"></a>
-<a href="https://nc-s.github.io/#about"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-dark.svg">
-  <img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-light.svg" width="158" alt="關於我">
-</picture></a>
+<h2>
+  <a href="https://github.com/NC-s/NC-s"><img align="right" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/lang-en.svg" width="99" alt="English"></a>
+  <a href="https://nc-s.github.io/#about"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-dark.svg" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-light.svg" width="173" alt="關於我"></picture></a>
+</h2>
 
-我在香港任職**系統分析程式員**，具備全端開發經驗。從手機和電腦的前端介面，到後端服務、資料庫及雲端基礎設施，我都參與設計和實作。
+我在香港任職**系統分析程式員**。
 
-<picture>
-  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-zh-mobile.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-zh.svg" alt="開發與創作工具 · Codex, Cursor, Claude Code, VS Code, n8n, Python, React Native, Expo, TypeScript, Expo Router, Xcode Simulator, React, Vue, Node.js, FastAPI, PHP, Laravel, CodeIgniter, SQL Server, PostgreSQL, MySQL, AWS, Docker, Playwright, Blender, Live2D, VTube Studio, ComfyUI, OpenPose, Figma, Rust, C++, Raspberry Pi, LoRa, Sigfox, AVR and ARM">
-</picture>
+我的工作涵蓋全端開發，從設計手機和電腦的操作介面，到開發後端 API、設計資料庫及部署雲端服務。
+
+<p>
+  <a href="https://nc-s.github.io/#about"><picture>  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-zh-mobile.svg?v=2" />  <img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-zh.svg?v=2" alt="開發與創作工具 · Codex, Cursor, Claude Code, VS Code, n8n, Python, React Native, Expo, TypeScript, Expo Router, Xcode Simulator, React, Vue, Node.js, FastAPI, PHP, Laravel, CodeIgniter, SQL Server, PostgreSQL, MySQL, AWS, Docker, Playwright, Blender, Live2D, VTube Studio, ComfyUI, OpenPose, Figma, Rust, C++, Raspberry Pi, LoRa, Sigfox, AVR and ARM"></picture></a>
+</p>
 
 <details>
 <summary><strong>展開看實作經驗</strong></summary>
@@ -25,9 +25,11 @@
 
 </details>
 
-## Harbour Lab 互動實驗室
+<h2>
+  <a href="https://nc-s.github.io/#lab"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/lab-dark.svg" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/lab-light.svg" width="208" alt="互動實驗室"></picture></a>
+</h2>
 
-頁首的維港夜景從一張 800 × 340 的畫布開始。點選下面的預覽圖，試玩色彩、動態、字體和聲音。
+五個用程式探索色彩、動態、聲音與字體的互動作品。
 
 <p>
   <a href="https://nc-s.github.io/colour.html"><img width="19%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/colour.svg" alt="Colour Index"></a>
@@ -38,14 +40,20 @@
 </p>
 
 - [色卡索引](https://nc-s.github.io/colour.html) — 比較 50 個色階、檢查文字對比度，複製 CSS 變數。
+
 - [微互動](https://nc-s.github.io/motion.html) — 試玩 16 個控制元件，包括彈性開關和磁力點陣。
+
 - [維港雨夜](https://nc-s.github.io/rain.html) — 切換點陣夜景、改變風向，聽着雨聲儲存你喜歡的一幀。
+
 - [介面材質](https://nc-s.github.io/material.html) — 在同一個專注計時器切換玻璃、紙張、蛋白石和等高線風格。
+
 - [點陣字工房](https://nc-s.github.io/type.html) — 把中英文打成會動的點陣海報，匯出 PNG 圖片。
 
 [完整原始碼](https://github.com/NC-s/NC-s.github.io) · [天際線繪圖](https://github.com/NC-s/NC-s.github.io/blob/main/harbour.js) · [雨滴與音效](https://github.com/NC-s/NC-s.github.io/blob/main/rain.js)
 
-## 資料視覺化
+<h2>
+  <a href="https://nc-s.github.io/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/projects-dark.svg" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/projects-light.svg" width="239" alt="資料視覺化"></picture></a>
+</h2>
 
 [交易系統監測](https://github.com/NC-s/Full-Stack-Website-with-Vue-React-and-D3.js-or-Chart.js)用 Python 模擬四個服務的活動，經 Express API 把資料送到 Vue，讓人比較各服務的延遲和處理量。
 
