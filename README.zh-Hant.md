@@ -7,7 +7,7 @@
 
 我在香港任職**系統分析程式員**。
 
-我的工作涵蓋全端開發，從設計手機和電腦的操作介面，到開發後端 API、設計資料庫及部署雲端服務。
+我負責全端開發，從手機和電腦的前端介面，到後端 API 和雲端服務，都有實作經驗。
 
 <p>
   <a href="https://nc-s.github.io/#about"><picture>  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-zh-mobile.svg?v=2" />  <img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-zh.svg?v=2" alt="開發與創作工具 · Codex, Cursor, Claude Code, VS Code, n8n, Python, React Native, Expo, TypeScript, Expo Router, Xcode Simulator, React, Vue, Node.js, FastAPI, PHP, Laravel, CodeIgniter, SQL Server, PostgreSQL, MySQL, AWS, Docker, Playwright, Blender, Live2D, VTube Studio, ComfyUI, OpenPose, Figma, Rust, C++, Raspberry Pi, LoRa, Sigfox, AVR and ARM"></picture></a>

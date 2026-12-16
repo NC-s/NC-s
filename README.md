@@ -7,7 +7,7 @@
 
 I’m an **Analyst Programmer** based in Hong Kong.
 
-I work across the full stack, from designing mobile and desktop interfaces to building back-end APIs and deploying services in the cloud.
+My work spans the full stack, from mobile and desktop interfaces to back-end APIs and cloud services.
 
 <p>
   <a href="https://nc-s.github.io/#about"><picture>  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-mobile.svg?v=2" />  <img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools.svg?v=2" alt="My toolkit · Codex, Cursor, Claude Code, VS Code, n8n, Python, React Native, Expo, TypeScript, Expo Router, Xcode Simulator, React, Vue, Node.js, FastAPI, PHP, Laravel, CodeIgniter, SQL Server, PostgreSQL, MySQL, AWS, Docker, Playwright, Blender, Live2D, VTube Studio, ComfyUI, OpenPose, Figma, Rust, C++, Raspberry Pi, LoRa, Sigfox, AVR and ARM"></picture></a>
