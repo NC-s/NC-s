@@ -55,9 +55,13 @@ Six browser experiments in colour, motion, typography and sound.
 [Explore the source](https://github.com/NC-s/NC-s.github.io) · [Skyline renderer](https://github.com/NC-s/NC-s.github.io/blob/main/harbour.js) · [Rain and audio](https://github.com/NC-s/NC-s.github.io/blob/main/rain.js)
 
 <h2>
-  <a href="https://nc-s.github.io/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/projects-dark.svg" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/projects-light.svg" width="239" alt="Data projects"></picture></a>
+  <a href="https://nc-s.github.io/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-dark.svg" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-light.svg" width="317" alt="Featured projects"></picture></a>
 </h2>
 
-[Trading telemetry](https://github.com/NC-s/Full-Stack-Website-with-Vue-React-and-D3.js-or-Chart.js) follows latency and throughput across four simulated services. Python generates the samples, Express serves them and Vue plots the results.
+<p><a href="https://nc-s.github.io/system-observatory/" target="_blank" rel="noopener noreferrer"><strong>System Observatory</strong></a> · Slow down Postgres, see which of six simulated services are affected and trace a request to find the bottleneck.</p>
 
-Two smaller Streamlit projects explore [airline sentiment](https://github.com/NC-s/Streamlit-Python-02) and [traffic collisions in New York City](https://github.com/NC-s/Streamlit-Python-01).
+<p><a href="https://nc-s.github.io/system-observatory/" target="_blank" rel="noopener noreferrer"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/observatory.svg" alt="System Observatory · Map of six simulated services and their response times"></a></p>
+
+<p><a href="https://nc-s.github.io/booking-engine/" target="_blank" rel="noopener noreferrer"><strong>Booking Engine</strong></a> · Reschedule across branches and test double bookings.</p>
+
+<p><a href="https://nc-s.github.io/model-viewer/" target="_blank" rel="noopener noreferrer"><strong>3D Model Viewer</strong></a> · Take apart a key switch or inspect your own OBJ file.</p>

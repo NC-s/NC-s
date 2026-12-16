@@ -55,9 +55,13 @@
 [完整原始碼](https://github.com/NC-s/NC-s.github.io) · [天際線繪圖](https://github.com/NC-s/NC-s.github.io/blob/main/harbour.js) · [雨滴與音效](https://github.com/NC-s/NC-s.github.io/blob/main/rain.js)
 
 <h2>
-  <a href="https://nc-s.github.io/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/projects-dark.svg" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/projects-light.svg" width="239" alt="資料視覺化"></picture></a>
+  <a href="https://nc-s.github.io/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-dark.svg" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-light.svg" width="317" alt="精選工程作品"></picture></a>
 </h2>
 
-[交易系統監測](https://github.com/NC-s/Full-Stack-Website-with-Vue-React-and-D3.js-or-Chart.js)用 Python 模擬四個服務的活動，經 Express API 把資料送到 Vue，讓人比較各服務的延遲和處理量。
+<p><a href="https://nc-s.github.io/system-observatory/" target="_blank" rel="noopener noreferrer"><strong>System Observatory</strong></a> · 讓 Postgres 查詢變慢，觀察六個模擬服務的延遲變化，再沿着請求追蹤找出瓶頸。</p>
 
-另外兩個 Streamlit 專案分別分析[乘客對航空公司的評價](https://github.com/NC-s/Streamlit-Python-02)和[紐約市交通事故分布](https://github.com/NC-s/Streamlit-Python-01)。
+<p><a href="https://nc-s.github.io/system-observatory/" target="_blank" rel="noopener noreferrer"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/observatory.svg" alt="System Observatory · 六個模擬服務的拓撲和延遲圖"></a></p>
+
+<p><a href="https://nc-s.github.io/booking-engine/" target="_blank" rel="noopener noreferrer"><strong>Booking Engine</strong></a> · 跨分店改期，測試兩人同時預約一個時段。</p>
+
+<p><a href="https://nc-s.github.io/model-viewer/" target="_blank" rel="noopener noreferrer"><strong>3D Model Viewer</strong></a> · 拆解機械鍵軸，或匯入自己的 OBJ 模型。</p>

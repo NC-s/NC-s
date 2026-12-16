@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 852 312" width="852" height="312" role="img" aria-labelledby="title desc">
+<title id="title">System Observatory</title>
+<desc id="desc">Simulated requests flow from the gateway to Identity, Catalog and Checkout, then to Redis or Postgres. The chart compares gateway response times over 60 seconds.</desc>
+<defs>
+  <linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#101c28"/><stop offset="1" stop-color="#0b141f"/></linearGradient>
+  <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#65efd0" stop-opacity=".22"/><stop offset=".7" stop-color="#65efd0" stop-opacity=".025"/><stop offset="1" stop-color="#65efd0" stop-opacity="0"/></linearGradient>
+  <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r=".82" fill="#406180" opacity=".44"/></pattern>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .flow { animation:traffic 3.8s linear infinite }
+      .flow.alt { animation-delay:-1.3s }
+      .flow.lag { animation-delay:-2.6s }
+      @keyframes traffic { from { stroke-dashoffset:0 } to { stroke-dashoffset:-200 } }
+    }
+  </style>
+</defs>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" fill="#eff5fc">
+  <rect x=".5" y=".5" width="851" height="311" rx="14" fill="url(#base)" stroke="#2c3d51"/>
+  <path d="M1 62.5H851 M528.5 62.5V311" fill="none" stroke="#27374a"/>
+  <rect x="1" y="63" width="526" height="236" fill="url(#dots)"/>
+  <g transform="translate(20 13)" stroke="#65efd0" stroke-width="1.95" fill="none">
+    <circle cx="18" cy="18" r="12"/>
+    <ellipse cx="18" cy="18" rx="19.5" ry="6" transform="rotate(-36 18 18)"/>
+    <circle cx="28" cy="9" r="3" fill="#65efd0" stroke="none"/>
+  </g>
+  <text x="66" y="39" font-size="22" font-weight="700" letter-spacing="-.55">System Observatory</text>
+  <g font-size="14">
+    <text x="649" y="37" fill="#a7b9ce" text-anchor="end">161 requests/s</text>
+    <path d="M668 23v16" stroke="#354659"/>
+    <circle cx="691" cy="31.5" r="8" fill="#65efd0" opacity=".11"/>
+    <circle cx="691" cy="31.5" r="3.7" fill="#65efd0"/>
+    <text x="705" y="37" fill="#65efd0">Simulated traffic</text>
+  </g>
+  <text x="21" y="88" font-size="16" fill="#eff5fc" font-weight="700">Service map</text>
+  <text x="507" y="88" font-size="13" fill="#a7b9ce" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" text-anchor="end">P95</text>
+  <g fill="none" stroke-width="1.6" stroke-linecap="round">
+  <path d="M152 195C175 195 175 125 198 125" stroke="#345869"/>
+  <path d="M152 195C175 195 175 125 198 125" stroke="#65efd0" stroke-width="2" stroke-dasharray="5 95" stroke-dashoffset="-56" class="flow lag"/>
+  <path d="M152 195C175 195 175 195 198 195" stroke="#345869"/>
+  <path d="M152 195C175 195 175 195 198 195" stroke="#65efd0" stroke-width="2" stroke-dasharray="5 95" stroke-dashoffset="-13" class="flow "/>
+  <path d="M152 195C175 195 175 265 198 265" stroke="#345869"/>
+  <path d="M152 195C175 195 175 265 198 265" stroke="#65efd0" stroke-width="2" stroke-dasharray="5 95" stroke-dashoffset="-32" class="flow alt"/>
+  <path d="M330 125C353 125 353 160 376 160" stroke="#345869"/>
+  <path d="M330 125C353 125 353 160 376 160" stroke="#65efd0" stroke-width="2" stroke-dasharray="5 95" stroke-dashoffset="-18" class="flow alt"/>
+  <path d="M330 195C353 195 353 160 376 160" stroke="#345869"/>
+  <path d="M330 195C353 195 353 160 376 160" stroke="#65efd0" stroke-width="2" stroke-dasharray="5 95" stroke-dashoffset="-44" class="flow lag"/>
+  <path d="M330 195C353 195 353 230 376 230" stroke="#345869"/>
+  <path d="M330 195C353 195 353 230 376 230" stroke="#65efd0" stroke-width="2" stroke-dasharray="5 95" stroke-dashoffset="-32" class="flow "/>
+  <path d="M330 265C353 265 353 230 376 230" stroke="#345869"/>
+  <path d="M330 265C353 265 353 230 376 230" stroke="#65efd0" stroke-width="2" stroke-dasharray="5 95" stroke-dashoffset="-11" class="flow alt"/>
+  </g>
+  <g transform="translate(20 169)">
+  <rect x=".5" y=".5" width="131" height="51" rx="9" fill="#103030" stroke="#408e83"/>
+  <g stroke="#65efd0" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round" transform="translate(10 15) scale(.92)"><path d="M12 2 3 7v10l9 5 9-5V7L12 2Zm0 20V12m-9-5 9 5 9-5M7.5 4.5l9 5"/></g>
+  <text x="40" y="22" font-size="14.5" fill="#defff5" font-weight="700">Gateway</text>
+  <text x="40" y="40" font-size="13" fill="#a7b9ce" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">137 ms</text>
+  <circle cx="120" cy="13" r="2.75" fill="#65efd0"/>
+  </g>
+  <g transform="translate(198 99)">
+  <rect x=".5" y=".5" width="131" height="51" rx="9" fill="#172635" stroke="#304258"/>
+  <g stroke="#bbd2e9" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round" transform="translate(10 15) scale(.92)"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2c0-7 16-7 16 0v2"/></g>
+  <text x="40" y="22" font-size="14.5" fill="#eff5fc" font-weight="700">Identity</text>
+  <text x="40" y="40" font-size="13" fill="#a7b9ce" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">98 ms</text>
+  <circle cx="120" cy="13" r="2.75" fill="#65efd0"/>
+  </g>
+  <g transform="translate(198 169)">
+  <rect x=".5" y=".5" width="131" height="51" rx="9" fill="#172635" stroke="#304258"/>
+  <g stroke="#bbd2e9" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round" transform="translate(10 15) scale(.92)"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/></g>
+  <text x="40" y="22" font-size="14.5" fill="#eff5fc" font-weight="700">Catalog</text>
+  <text x="40" y="40" font-size="13" fill="#a7b9ce" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">125 ms</text>
+  <circle cx="120" cy="13" r="2.75" fill="#65efd0"/>
+  </g>
+  <g transform="translate(198 239)">
+  <rect x=".5" y=".5" width="131" height="51" rx="9" fill="#172635" stroke="#304258"/>
+  <g stroke="#bbd2e9" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round" transform="translate(10 15) scale(.92)"><path d="M4 7h16l1 14H3L4 7Zm5 2V5a3 3 0 1 1 6 0v4"/></g>
+  <text x="40" y="22" font-size="14.5" fill="#eff5fc" font-weight="700">Checkout</text>
+  <text x="40" y="40" font-size="13" fill="#a7b9ce" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">153 ms</text>
+  <circle cx="120" cy="13" r="2.75" fill="#65efd0"/>
+  </g>
+  <g transform="translate(376 134)">
+  <rect x=".5" y=".5" width="131" height="51" rx="9" fill="#172635" stroke="#304258"/>
+  <g stroke="#bbd2e9" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round" transform="translate(10 15) scale(.92)"><path d="m12 2 10 5-10 5L2 7l10-5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></g>
+  <text x="40" y="22" font-size="14.5" fill="#eff5fc" font-weight="700">Redis</text>
+  <text x="40" y="40" font-size="13" fill="#a7b9ce" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">30 ms</text>
+  <circle cx="120" cy="13" r="2.75" fill="#65efd0"/>
+  </g>
+  <g transform="translate(376 204)">
+  <rect x=".5" y=".5" width="131" height="51" rx="9" fill="#172635" stroke="#304258"/>
+  <g stroke="#bbd2e9" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round" transform="translate(10 15) scale(.92)"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14a8 3 0 0 0 16 0V5M4 12a8 3 0 0 0 16 0"/></g>
+  <text x="40" y="22" font-size="14.5" fill="#eff5fc" font-weight="700">Postgres</text>
+  <text x="40" y="40" font-size="13" fill="#a7b9ce" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">109 ms</text>
+  <circle cx="120" cy="13" r="2.75" fill="#65efd0"/>
+  </g>
+  <text x="550" y="88" font-size="16" fill="#eff5fc" font-weight="700">Response time</text>
+  <text x="830" y="88" font-size="13" fill="#a7b9ce" text-anchor="end">Gateway</text>
+  <path d="M551 112h14" fill="none" stroke="#65efd0" stroke-width="3" stroke-linecap="round"/>
+  <text x="573" y="117" font-size="13" fill="#a7b9ce" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">P95</text>
+  <text x="604" y="117" font-size="14" fill="#eff5fc" font-weight="700">137 ms</text>
+  <path d="M702 112h14" fill="none" stroke="#ae9aff" stroke-width="3" stroke-linecap="round"/>
+  <text x="724" y="117" font-size="13" fill="#a7b9ce" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">P50</text>
+  <text x="755" y="117" font-size="14" fill="#eff5fc" font-weight="700">64 ms</text>
+  <path d="M587 263.0H827" stroke="#273c4d" stroke-dasharray="3 4"/>
+  <text x="577" y="267.0" font-size="11.8" fill="#8ea4b9" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" text-anchor="end">0</text>
+  <path d="M587 231.1H827" stroke="#273c4d" stroke-dasharray="3 4"/>
+  <text x="577" y="235.1" font-size="11.8" fill="#8ea4b9" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" text-anchor="end">50</text>
+  <path d="M587 199.2H827" stroke="#273c4d" stroke-dasharray="3 4"/>
+  <text x="577" y="203.2" font-size="11.8" fill="#8ea4b9" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" text-anchor="end">100</text>
+  <path d="M587 167.3H827" stroke="#273c4d" stroke-dasharray="3 4"/>
+  <text x="577" y="171.3" font-size="11.8" fill="#8ea4b9" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" text-anchor="end">150</text>
+  <path d="M587 135.4H827" stroke="#273c4d" stroke-dasharray="3 4"/>
+  <text x="577" y="139.4" font-size="11.8" fill="#8ea4b9" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" text-anchor="end">200</text>
+  <path d="M587.0,167.3 591.1,157.1 595.1,160.3 599.2,171.1 603.3,157.7 607.3,155.8 611.4,160.9 615.5,164.7 619.5,166.0 623.6,173.7 627.7,171.8 631.7,189.6 635.8,187.1 639.9,184.5 643.9,190.9 648.0,194.1 652.1,190.9 656.2,190.9 660.2,190.9 664.3,187.7 668.4,187.1 672.4,190.3 676.5,182.6 680.6,184.5 684.6,184.5 688.7,176.9 692.8,188.4 696.8,187.7 700.9,181.3 705.0,180.7 709.0,178.8 713.1,183.2 717.2,182.6 721.2,182.6 725.3,171.8 729.4,179.4 733.4,184.5 737.5,180.7 741.6,179.4 745.6,184.5 749.7,189.0 753.8,184.5 757.8,192.8 761.9,194.1 766.0,190.9 770.1,192.2 774.1,185.2 778.2,192.8 782.3,189.0 786.3,180.1 790.4,186.4 794.5,188.4 798.5,187.1 802.6,176.2 806.7,192.2 810.7,175.0 814.8,184.5 818.9,185.2 822.9,166.0 827.0,175.6 V263H587Z" fill="url(#area)"/>
+  <path d="M587.0,167.3 591.1,157.1 595.1,160.3 599.2,171.1 603.3,157.7 607.3,155.8 611.4,160.9 615.5,164.7 619.5,166.0 623.6,173.7 627.7,171.8 631.7,189.6 635.8,187.1 639.9,184.5 643.9,190.9 648.0,194.1 652.1,190.9 656.2,190.9 660.2,190.9 664.3,187.7 668.4,187.1 672.4,190.3 676.5,182.6 680.6,184.5 684.6,184.5 688.7,176.9 692.8,188.4 696.8,187.7 700.9,181.3 705.0,180.7 709.0,178.8 713.1,183.2 717.2,182.6 721.2,182.6 725.3,171.8 729.4,179.4 733.4,184.5 737.5,180.7 741.6,179.4 745.6,184.5 749.7,189.0 753.8,184.5 757.8,192.8 761.9,194.1 766.0,190.9 770.1,192.2 774.1,185.2 778.2,192.8 782.3,189.0 786.3,180.1 790.4,186.4 794.5,188.4 798.5,187.1 802.6,176.2 806.7,192.2 810.7,175.0 814.8,184.5 818.9,185.2 822.9,166.0 827.0,175.6" fill="none" stroke="#65efd0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="827" cy="175.6" r="6.5" fill="#65efd0" opacity=".18"/>
+  <circle cx="827" cy="175.6" r="3.4" fill="#65efd0" stroke="#101925"/>
+  <path d="M587.0,221.5 591.1,218.3 595.1,218.3 599.2,222.8 603.3,219.6 607.3,217.1 611.4,217.7 615.5,222.2 619.5,222.8 623.6,225.4 627.7,226.0 631.7,226.6 635.8,229.8 639.9,231.1 643.9,231.7 648.0,233.0 652.1,231.7 656.2,233.0 660.2,231.7 664.3,229.8 668.4,230.5 672.4,231.7 676.5,229.2 680.6,229.2 684.6,228.5 688.7,229.8 692.8,227.3 696.8,231.7 700.9,226.6 705.0,226.0 709.0,226.0 713.1,225.4 717.2,226.6 721.2,228.5 725.3,227.9 729.4,226.0 733.4,233.0 737.5,229.2 741.6,227.3 745.6,229.2 749.7,229.2 753.8,233.7 757.8,231.7 761.9,231.1 766.0,231.1 770.1,233.0 774.1,230.5 778.2,232.4 782.3,233.0 786.3,228.5 790.4,231.7 794.5,234.3 798.5,229.8 802.6,231.7 806.7,232.4 810.7,228.5 814.8,228.5 818.9,227.3 822.9,222.2 827.0,222.2" fill="none" stroke="#ae9aff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="827" cy="222.2" r="6.5" fill="#ae9aff" opacity=".18"/>
+  <circle cx="827" cy="222.2" r="3.4" fill="#ae9aff" stroke="#101925"/>
+  <text x="587" y="288" font-size="12.5" fill="#a7b9ce" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">60s ago</text>
+  <text x="830" y="288" font-size="12.5" fill="#a7b9ce" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" text-anchor="end">Now</text>
+</g>
+</svg>
