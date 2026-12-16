@@ -7,10 +7,10 @@
 
 I’m an **Analyst Programmer** based in Hong Kong.
 
-My work spans the full stack, from mobile and desktop interfaces to back-end APIs and cloud services.
+I build mobile apps and web platforms for retail teams. My work spans the full stack, from the screens staff use on phones and desktops to the APIs, databases and AWS services behind them.
 
 <p>
-  <a href="https://nc-s.github.io/#about"><picture>  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-mobile.svg?v=2" />  <img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools.svg?v=2" alt="My toolkit · Codex, Cursor, Claude Code, VS Code, n8n, Python, React Native, Expo, TypeScript, Expo Router, Xcode Simulator, React, Vue, Node.js, FastAPI, PHP, Laravel, CodeIgniter, SQL Server, PostgreSQL, MySQL, AWS, Docker, Playwright, Blender, Live2D, VTube Studio, ComfyUI, OpenPose, Figma, Rust, C++, Raspberry Pi, LoRa, Sigfox, AVR and ARM"></picture></a>
+  <a href="https://nc-s.github.io/#about"><picture>  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-mobile.svg?v=3" />  <img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools.svg?v=3" alt="My toolkit · Codex, Cursor, Claude Code, VS Code, n8n, Python, React Native, Expo, TypeScript, Expo Router, Xcode Simulator, React, Vue, Node.js, FastAPI, PHP, Laravel, CodeIgniter, SQL Server, PostgreSQL, MySQL, AWS EC2, KMS, RDS, Docker, Playwright, Blender, Live2D, VTube Studio, ComfyUI, OpenPose, Figma, Rust, C++, Raspberry Pi, LoRa, Sigfox, AVR and ARM"></picture></a>
 </p>
 
 <details>
@@ -19,7 +19,7 @@ My work spans the full stack, from mobile and desktop interfaces to back-end API
 - **Mobile** · I build bilingual apps with React Native, TypeScript, Expo and Expo Router. I test on Android devices and in the iOS Simulator.
 - **Web and data** · I build web applications with Vue, PHP, Laravel and CodeIgniter. I use SQL Server stored procedures and regression tests to check data integrity.
 - **Development** · I use Codex, Cursor and Claude Code to follow unfamiliar code paths, split changes into small diffs and write regression tests. My day-to-day tools include VS Code, GitHub, GitLab, Playwright, Jira and Figma.
-- **Cloud and integrations** · I work with Amazon EC2 and RDS. I’ve integrated Google Calendar, Microsoft Graph, FCM and Expo push notifications.
+- **Cloud and integrations** · I work with AWS EC2, RDS and KMS. I’ve integrated Google Calendar, Microsoft Graph, FCM and Expo push notifications.
 - **Characters and voice** · I connected a Japanese-speaking assistant to VOICEVOX in Docker and animated a Live2D character in VTube Studio. I also explore Blender rigging and pose control with ComfyUI, ControlNet and OpenPose.
 - **Hardware and maps** · I built a location tracker using Sigfox, LoRa and a Raspberry Pi. It recorded positions in MySQL and MariaDB and plotted updates on Google Maps.
 
@@ -29,25 +29,28 @@ My work spans the full stack, from mobile and desktop interfaces to back-end API
   <a href="https://nc-s.github.io/#lab"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/lab-dark.svg" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/lab-light.svg" width="208" alt="Harbour Lab"></picture></a>
 </h2>
 
-Five interactive experiments in colour, motion, sound and typography.
+Six browser experiments in colour, motion, typography and sound.
 
 <p>
-  <a href="https://nc-s.github.io/colour.html"><img width="19%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/colour.svg" alt="Colour Index"></a>
-  <a href="https://nc-s.github.io/motion.html"><img width="19%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/motion.svg" alt="Motion Studies"></a>
-  <a href="https://nc-s.github.io/rain.html"><img width="19%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/rain.png" alt="Harbour Rain"></a>
-  <a href="https://nc-s.github.io/material.html"><img width="19%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/material.svg" alt="Material Studies"></a>
-  <a href="https://nc-s.github.io/type.html"><img width="19%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/type.svg" alt="Dot Foundry"></a>
+  <a href="https://nc-s.github.io/colour.html"><img width="16%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/colour.svg" alt="Colour Index"></a>
+  <a href="https://nc-s.github.io/motion.html"><img width="16%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/motion.svg" alt="Motion Studies"></a>
+  <a href="https://nc-s.github.io/rain.html"><img width="16%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/rain.png" alt="Harbour Rain"></a>
+  <a href="https://nc-s.github.io/material.html"><img width="16%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/material.svg" alt="Material Studies"></a>
+  <a href="https://nc-s.github.io/type.html"><img width="16%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/type.svg" alt="Dot Foundry"></a>
+  <a href="https://nc-s.github.io/voice.html"><img width="16%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/voice.png" alt="AI Character Lab"></a>
 </p>
 
 - [Colour Index](https://nc-s.github.io/colour.html) — Compare 50 shades, check contrast and copy CSS variables.
 
 - [Motion Studies](https://nc-s.github.io/motion.html) — Try 16 interactions, from a springy switch to a magnetic dot grid.
 
-- [Harbour Rain](https://nc-s.github.io/rain.html) — Turn the skyline into a dot matrix, change the wind and listen to the rain.
+- [Harbour Rain](https://nc-s.github.io/rain.html) — Follow Hong Kong’s daylight cycle, roll in the fog or listen to rain over the harbour.
 
 - [Material Studies](https://nc-s.github.io/material.html) — See how a focus timer changes with glass, paper, opal and contour lines.
 
 - [Dot Foundry](https://nc-s.github.io/type.html) — Turn a line of text into a moving dot poster and export a PNG.
+
+- [AI Character Lab](https://nc-s.github.io/voice.html) — Meet Miso, a pixel cat with expressive reactions, rule-based replies and optional speech.
 
 [Explore the source](https://github.com/NC-s/NC-s.github.io) · [Skyline renderer](https://github.com/NC-s/NC-s.github.io/blob/main/harbour.js) · [Rain and audio](https://github.com/NC-s/NC-s.github.io/blob/main/rain.js)
 
