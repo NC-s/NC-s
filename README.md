@@ -14,32 +14,23 @@ Recent projects include bilingual apps, workflow automation and integrations wit
 
 ### [System Observatory](https://nc-s.github.io/system-observatory/?lang=en)
 
-A successful request can still be slow. Inspect individual spans, compare P50, P95 and P99 across six simulated services, and replay the incident to see when the gateway recovered.
+A slow database query sends latency climbing across six simulated services. The walkthrough traces the delay to its source and replays the incident after recovery.
 
-<p><a href="https://nc-s.github.io/system-observatory/?lang=en#waterfall" target="_blank" rel="noopener noreferrer"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/observatory.svg" alt="System Observatory · Map of six simulated services and their response times"></a></p>
+<p><a href="https://nc-s.github.io/system-observatory/?lang=en" target="_blank" rel="noopener noreferrer"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/observatory.svg" alt="System Observatory · Map of six simulated services and their response times"></a></p>
 
-[Investigate an incident](https://nc-s.github.io/system-observatory/?lang=en#guide) · [Trace waterfall](https://nc-s.github.io/system-observatory/?lang=en#waterfall) · [Architecture](https://nc-s.github.io/?lang=en#system-observatory-architecture) · [Engineering Notes](https://nc-s.github.io/?lang=en#system-observatory-notes)
+[Watch the walkthrough](https://nc-s.github.io/system-observatory/?lang=en)
 
 ### [Booking Engine](https://nc-s.github.io/booking-engine/?lang=en)
 
-Simulate up to eight guests competing for one time slot. Roll back a failed write, retry a request and check the audit log.
+Several guests try to book the last available slot. The audit trail shows which request succeeded, what happened on retry and how the system handled a failed write.
 
-[Simulate a booking conflict](https://nc-s.github.io/booking-engine/?lang=en#conflict) · [Data model](https://nc-s.github.io/booking-engine/?lang=en#schema) · [Architecture](https://nc-s.github.io/?lang=en#booking-engine-architecture) · [Engineering Notes](https://nc-s.github.io/?lang=en#booking-engine-notes)
+[Watch the walkthrough](https://nc-s.github.io/booking-engine/?lang=en)
 
 ### [3D Model Viewer](https://nc-s.github.io/model-viewer/?lang=en)
 
-Take a mechanical key switch apart in a software renderer. Isolate a part, cut a section or compare two finishes under the same light.
+A mechanical key switch comes apart in a software renderer. Wireframes reveal the geometry of each part before the view switches to a comparison of surface finishes.
 
-[Explore the assembly](https://nc-s.github.io/model-viewer/?lang=en#assembly) · [Compare materials](https://nc-s.github.io/model-viewer/?lang=en#compare) · [Architecture](https://nc-s.github.io/?lang=en#model-viewer-architecture) · [Engineering Notes](https://nc-s.github.io/?lang=en#model-viewer-notes)
-
-<details>
-<summary><strong>Explore the code and tests</strong></summary>
-
-- [System Observatory](https://github.com/NC-s/NC-s.github.io/blob/main/system-observatory/README.md) · Service map, percentiles and error budgets
-- [Booking Engine](https://github.com/NC-s/NC-s.github.io/blob/main/booking-engine/README.md) · Version checks, transactions and idempotent retries
-- [3D Model Viewer](https://github.com/NC-s/NC-s.github.io/blob/main/model-viewer/README.md) · Geometry, clipping and depth testing
-
-</details>
+[Watch the walkthrough](https://nc-s.github.io/model-viewer/?lang=en)
 
 <h2>
   <a href="https://nc-s.github.io/?lang=en#expertise"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/expertise-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/expertise-light.svg?v=2" width="351" alt="Technical Expertise"></picture></a>
@@ -79,31 +70,29 @@ Take a mechanical key switch apart in a software renderer. Isolate a part, cut a
 Eight interactive experiments in graphics, motion, sound and interface design.
 
 <p>
-  <a href="https://nc-s.github.io/rain.html?lang=en"><img width="24%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/rain.png" alt="Harbour Rain"></a>
-  <a href="https://nc-s.github.io/shader.html?lang=en"><img width="24%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/shader.png" alt="Shader Lab"></a>
-  <a href="https://nc-s.github.io/pixel.html?lang=en"><img width="24%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/pixel.png" alt="Pixel Studio"></a>
-  <a href="https://nc-s.github.io/voice.html?lang=en"><img width="24%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/voice.png" alt="AI Character Lab"></a>
+  <a href="https://nc-s.github.io/rain.html?lang=en"><img width="24%" src="https://nc-s.github.io/covers/rain.png" alt="Harbour Rain"></a>
+  <a href="https://nc-s.github.io/shader.html?lang=en"><img width="24%" src="https://nc-s.github.io/covers/shader.png" alt="Shader Lab"></a>
+  <a href="https://nc-s.github.io/pixel.html?lang=en"><img width="24%" src="https://nc-s.github.io/covers/pixel.png" alt="Pixel Studio"></a>
+  <a href="https://nc-s.github.io/voice.html?lang=en"><img width="24%" src="https://nc-s.github.io/covers/voice.png" alt="AI Character Lab"></a>
 </p>
 
 <p>
-  <a href="https://nc-s.github.io/colour.html?lang=en"><img width="24%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/colour.svg" alt="Palette Studio"></a>
-  <a href="https://nc-s.github.io/motion.html?lang=en"><img width="24%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/motion.svg" alt="Motion Studies"></a>
-  <a href="https://nc-s.github.io/material.html?lang=en"><img width="24%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/material.svg" alt="Design DNA"></a>
-  <a href="https://nc-s.github.io/type.html?lang=en"><img width="24%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/type.svg" alt="Dot Foundry"></a>
+  <a href="https://nc-s.github.io/colour.html?lang=en"><img width="24%" src="https://nc-s.github.io/covers/colour.svg" alt="Palette Studio"></a>
+  <a href="https://nc-s.github.io/motion.html?lang=en"><img width="24%" src="https://nc-s.github.io/covers/motion.svg" alt="Motion Studies"></a>
+  <a href="https://nc-s.github.io/material.html?lang=en"><img width="24%" src="https://nc-s.github.io/covers/material.svg" alt="Design DNA"></a>
+  <a href="https://nc-s.github.io/type.html?lang=en"><img width="24%" src="https://nc-s.github.io/covers/type.svg" alt="Dot Foundry"></a>
 </p>
 
 <details>
 <summary><strong>Explore all eight experiments</strong></summary>
 
 - [Harbour Rain](https://nc-s.github.io/rain.html?lang=en) · Watch the ferry in mist or rain, from night to dawn and blue hour.
-- [Shader Lab](https://nc-s.github.io/shader.html?lang=en) · Edit GLSL, tune the shader and follow the frame rate.
+- [Shader Lab](https://nc-s.github.io/shader.html?lang=en) · Tune four presets or write a custom GLSL fragment shader.
 - [Pixel Studio](https://nc-s.github.io/pixel.html?lang=en) · Draw on layers and export a GIF or a 24-frame sprite sheet.
 - [AI Character Lab](https://nc-s.github.io/voice.html?lang=en) · Chat with Miso, try different expressions and tune device speech.
 - [Palette Studio](https://nc-s.github.io/colour.html?lang=en) · Extract a palette from a photo and preview colour vision differences.
-- [Motion Studies](https://nc-s.github.io/motion.html?lang=en) · Tune 36 interactions and export spring animations.
+- [Motion Studies](https://nc-s.github.io/motion.html?lang=en) · Try 36 interactions and export a custom spring curve.
 - [Design DNA](https://nc-s.github.io/material.html?lang=en) · Compare six visual styles and export a DESIGN.md.
 - [Dot Foundry](https://nc-s.github.io/type.html?lang=en) · Animate dot lettering and export a GIF, SVG or transparent PNG.
-
-[Explore the source](https://github.com/NC-s/NC-s.github.io) · [Skyline renderer](https://github.com/NC-s/NC-s.github.io/blob/main/harbour.js) · [Rain and audio](https://github.com/NC-s/NC-s.github.io/blob/main/rain.js)
 
 </details>

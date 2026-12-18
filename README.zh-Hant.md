@@ -14,32 +14,23 @@
 
 ### [System Observatory](https://nc-s.github.io/system-observatory/?lang=zh-Hant)
 
-追蹤請求在六個模擬服務中的耗時，對照 P50、P95 和 P99，重播事故找出閘道恢復的時間。
+六個模擬服務中，一次緩慢的資料庫查詢會影響哪些請求？影片從延遲高峰追查原因，再重播服務恢復的過程。
 
-<p><a href="https://nc-s.github.io/system-observatory/?lang=zh-Hant#waterfall" target="_blank" rel="noopener noreferrer"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/observatory.svg" alt="System Observatory · 六個模擬服務的拓撲和延遲圖"></a></p>
+<p><a href="https://nc-s.github.io/system-observatory/?lang=zh-Hant" target="_blank" rel="noopener noreferrer"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/observatory.svg" alt="System Observatory · 六個模擬服務的拓撲和延遲圖"></a></p>
 
-[故障導覽](https://nc-s.github.io/system-observatory/?lang=zh-Hant#guide) · [追蹤瀑布圖](https://nc-s.github.io/system-observatory/?lang=zh-Hant#waterfall) · [系統架構](https://nc-s.github.io/?lang=zh-Hant#system-observatory-architecture) · [開發筆記](https://nc-s.github.io/?lang=zh-Hant#system-observatory-notes)
+[觀看示範影片](https://nc-s.github.io/system-observatory/?lang=zh-Hant)
 
 ### [Booking Engine](https://nc-s.github.io/booking-engine/?lang=zh-Hant)
 
-模擬最多八人搶訂同一時段，試試在寫入失敗後回滾、重送請求，再翻查操作紀錄。
+多位顧客同時預約最後一個時段。從操作紀錄可以看到誰成功預約、重送請求的結果，以及首次寫入失敗後的回滾過程。
 
-[模擬多人搶位](https://nc-s.github.io/booking-engine/?lang=zh-Hant#conflict) · [資料關聯圖](https://nc-s.github.io/booking-engine/?lang=zh-Hant#schema) · [系統架構](https://nc-s.github.io/?lang=zh-Hant#booking-engine-architecture) · [開發筆記](https://nc-s.github.io/?lang=zh-Hant#booking-engine-notes)
+[觀看示範影片](https://nc-s.github.io/booking-engine/?lang=zh-Hant)
 
 ### [3D Model Viewer](https://nc-s.github.io/model-viewer/?lang=zh-Hant)
 
-在軟件繪圖引擎中分解機械鍵軸、單獨檢視零件、查看剖面，或在相同光線下比較材質。
+旋轉並拆解機械鍵軸，從線框檢視零件的幾何結構，再比較不同表面材質的光影。
 
-[分解機械鍵軸](https://nc-s.github.io/model-viewer/?lang=zh-Hant#assembly) · [比較材質](https://nc-s.github.io/model-viewer/?lang=zh-Hant#compare) · [系統架構](https://nc-s.github.io/?lang=zh-Hant#model-viewer-architecture) · [開發筆記](https://nc-s.github.io/?lang=zh-Hant#model-viewer-notes)
-
-<details>
-<summary><strong>查看程式碼及測試</strong></summary>
-
-- [System Observatory](https://github.com/NC-s/NC-s.github.io/blob/main/system-observatory/README.md) · 服務關聯、百分位數和錯誤預算
-- [Booking Engine](https://github.com/NC-s/NC-s.github.io/blob/main/booking-engine/README.md) · 版本檢查、交易回滾和冪等重試
-- [3D Model Viewer](https://github.com/NC-s/NC-s.github.io/blob/main/model-viewer/README.md) · 網格、剖切及深度測試
-
-</details>
+[觀看示範影片](https://nc-s.github.io/model-viewer/?lang=zh-Hant)
 
 <h2>
   <a href="https://nc-s.github.io/?lang=zh-Hant#expertise"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/expertise-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/expertise-light.svg?v=2" width="351" alt="技術專長"></picture></a>
@@ -79,31 +70,29 @@
 八個探索圖像、動態、聲音和介面設計的互動實驗。
 
 <p>
-  <a href="https://nc-s.github.io/rain.html?lang=zh-Hant"><img width="24%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/rain.png" alt="維港雨景"></a>
-  <a href="https://nc-s.github.io/shader.html?lang=zh-Hant"><img width="24%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/shader.png" alt="光影實驗室"></a>
-  <a href="https://nc-s.github.io/pixel.html?lang=zh-Hant"><img width="24%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/pixel.png" alt="像素工房"></a>
-  <a href="https://nc-s.github.io/voice.html?lang=zh-Hant"><img width="24%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/voice.png" alt="角色語音實驗室"></a>
+  <a href="https://nc-s.github.io/rain.html?lang=zh-Hant"><img width="24%" src="https://nc-s.github.io/covers/rain.png" alt="維港雨景"></a>
+  <a href="https://nc-s.github.io/shader.html?lang=zh-Hant"><img width="24%" src="https://nc-s.github.io/covers/shader.png" alt="光影實驗室"></a>
+  <a href="https://nc-s.github.io/pixel.html?lang=zh-Hant"><img width="24%" src="https://nc-s.github.io/covers/pixel.png" alt="像素工房"></a>
+  <a href="https://nc-s.github.io/voice.html?lang=zh-Hant"><img width="24%" src="https://nc-s.github.io/covers/voice.png" alt="角色語音實驗室"></a>
 </p>
 
 <p>
-  <a href="https://nc-s.github.io/colour.html?lang=zh-Hant"><img width="24%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/colour.svg" alt="調色工房"></a>
-  <a href="https://nc-s.github.io/motion.html?lang=zh-Hant"><img width="24%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/motion.svg" alt="微互動"></a>
-  <a href="https://nc-s.github.io/material.html?lang=zh-Hant"><img width="24%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/material.svg" alt="設計基因"></a>
-  <a href="https://nc-s.github.io/type.html?lang=zh-Hant"><img width="24%" src="https://raw.githubusercontent.com/NC-s/NC-s.github.io/main/covers/type.svg" alt="點陣字工房"></a>
+  <a href="https://nc-s.github.io/colour.html?lang=zh-Hant"><img width="24%" src="https://nc-s.github.io/covers/colour.svg" alt="調色工房"></a>
+  <a href="https://nc-s.github.io/motion.html?lang=zh-Hant"><img width="24%" src="https://nc-s.github.io/covers/motion.svg" alt="微互動"></a>
+  <a href="https://nc-s.github.io/material.html?lang=zh-Hant"><img width="24%" src="https://nc-s.github.io/covers/material.svg" alt="設計基因"></a>
+  <a href="https://nc-s.github.io/type.html?lang=zh-Hant"><img width="24%" src="https://nc-s.github.io/covers/type.svg" alt="點陣字工房"></a>
 </p>
 
 <details>
 <summary><strong>展開八個互動實驗</strong></summary>
 
 - [維港雨景](https://nc-s.github.io/rain.html?lang=zh-Hant) · 看渡輪穿過霧雨，欣賞維港從深夜到晨曦及藍調時刻的變化。
-- [光影實驗室](https://nc-s.github.io/shader.html?lang=zh-Hant) · 編輯 GLSL、調整參數，查看即時幀率。
+- [光影實驗室](https://nc-s.github.io/shader.html?lang=zh-Hant) · 試用四種預設效果，或自行編寫 GLSL 片段著色器。
 - [像素工房](https://nc-s.github.io/pixel.html?lang=zh-Hant) · 分層繪畫，匯出 GIF 或 24 格精靈圖集。
 - [角色語音實驗室](https://nc-s.github.io/voice.html?lang=zh-Hant) · 與 Miso 聊天，切換表情和調節裝置語音。
 - [調色工房](https://nc-s.github.io/colour.html?lang=zh-Hant) · 從相片擷取配色，模擬不同色覺。
-- [微互動](https://nc-s.github.io/motion.html?lang=zh-Hant) · 調校 36 種互動，匯出彈簧動畫。
+- [微互動](https://nc-s.github.io/motion.html?lang=zh-Hant) · 體驗 36 種互動，匯出自訂的彈簧曲線。
 - [設計基因](https://nc-s.github.io/material.html?lang=zh-Hant) · 比較六套設計風格，匯出 DESIGN.md。
 - [點陣字工房](https://nc-s.github.io/type.html?lang=zh-Hant) · 製作點陣字動畫，匯出 GIF、SVG 或透明 PNG。
-
-[完整原始碼](https://github.com/NC-s/NC-s.github.io) · [天際線繪圖](https://github.com/NC-s/NC-s.github.io/blob/main/harbour.js) · [雨滴與音效](https://github.com/NC-s/NC-s.github.io/blob/main/rain.js)
 
 </details>
