@@ -14,11 +14,11 @@
 
 ### [System Observatory](https://nc-s.github.io/system-observatory/?lang=zh-Hant)
 
-六個模擬服務中，一次緩慢的資料庫查詢會影響哪些請求？影片從延遲高峰追查原因，再重播服務恢復的過程。
+模擬一次資料庫查詢延遲，在六個服務間追蹤請求，對照 P50、P95 和 P99，再重播事故，找出系統恢復的時間。
 
 <p><a href="https://nc-s.github.io/system-observatory/?lang=zh-Hant" target="_blank" rel="noopener noreferrer"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/observatory.svg" alt="System Observatory · 六個模擬服務的拓撲和延遲圖"></a></p>
 
-[觀看示範影片](https://nc-s.github.io/system-observatory/?lang=zh-Hant)
+[試用儀表板](https://nc-s.github.io/system-observatory/?lang=zh-Hant) · [故障排查導覽](https://nc-s.github.io/system-observatory/?lang=zh-Hant#guide) · [追蹤瀑布圖](https://nc-s.github.io/system-observatory/?lang=zh-Hant#waterfall)
 
 ### [Booking Engine](https://nc-s.github.io/booking-engine/?lang=zh-Hant)
 

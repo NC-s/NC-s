@@ -14,11 +14,11 @@ Recent projects include bilingual apps, workflow automation and integrations wit
 
 ### [System Observatory](https://nc-s.github.io/system-observatory/?lang=en)
 
-A slow database query sends latency climbing across six simulated services. The walkthrough traces the delay to its source and replays the incident after recovery.
+Simulate a database slowdown across six services. Follow a request through the trace waterfall, compare P50, P95 and P99 latency, then replay the incident.
 
 <p><a href="https://nc-s.github.io/system-observatory/?lang=en" target="_blank" rel="noopener noreferrer"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/observatory.svg" alt="System Observatory · Map of six simulated services and their response times"></a></p>
 
-[Watch the walkthrough](https://nc-s.github.io/system-observatory/?lang=en)
+[Try the dashboard](https://nc-s.github.io/system-observatory/?lang=en) · [Guided diagnosis](https://nc-s.github.io/system-observatory/?lang=en#guide) · [Trace waterfall](https://nc-s.github.io/system-observatory/?lang=en#waterfall)
 
 ### [Booking Engine](https://nc-s.github.io/booking-engine/?lang=en)
 
