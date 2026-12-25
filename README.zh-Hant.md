@@ -5,9 +5,9 @@
   <a href="https://nc-s.github.io/?lang=zh-Hant#about"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-light.svg?v=2" width="173" alt="關於我"></picture></a>
 </h2>
 
-我在香港任職**系統分析程式員**，專注手機應用與網頁系統的全端開發。
+我在香港任職**系統分析程式員**，負責手機應用、網頁系統與雲端服務的全端開發。
 
-近期項目涵蓋中英雙語應用程式、業務流程自動化，以及 ERP 與 CRM 整合。工作範圍由需求分析、API 和資料庫設計，一直到自動化測試及 AWS 部署。
+近期項目包括支援兩個品牌的雙語手機應用、採購審批自動化及 CRM 工具。工作涵蓋系統分析、API 和資料庫設計、AWS 部署及上線後支援。
 
 <h2><a href="https://nc-s.github.io/?lang=zh-Hant#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-light.svg?v=2" width="317" alt="精選工程作品"></picture></a>
 </h2>
@@ -18,34 +18,34 @@
 
 <p><a href="https://nc-s.github.io/system-observatory/?lang=zh-Hant" target="_blank" rel="noopener noreferrer"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/observatory.svg" alt="System Observatory · 六個模擬服務的拓撲和延遲圖"></a></p>
 
-[試用儀表板](https://nc-s.github.io/system-observatory/?lang=zh-Hant) · [故障排查導覽](https://nc-s.github.io/system-observatory/?lang=zh-Hant#guide) · [追蹤瀑布圖](https://nc-s.github.io/system-observatory/?lang=zh-Hant#waterfall)
+[試用儀表板](https://nc-s.github.io/system-observatory/?lang=zh-Hant) · [故障排查導覽](https://nc-s.github.io/system-observatory/?lang=zh-Hant#guide) · [追蹤瀑布圖](https://nc-s.github.io/system-observatory/?lang=zh-Hant#waterfall) · [工程筆記](https://nc-s.github.io/?lang=zh-Hant#inside-observatory "怎樣從總耗時找出瓶頸")
 
 ### [Booking Engine](https://nc-s.github.io/booking-engine/?lang=zh-Hant)
 
-多位顧客同時預約最後一個時段。從操作紀錄可以看到誰成功預約、重送請求的結果，以及首次寫入失敗後的回滾過程。
+影片模擬多位顧客同時預約最後一個時段。從操作紀錄可以看到誰成功預約、重送請求的結果，以及首次寫入失敗後的回滾過程。
 
-[觀看示範影片](https://nc-s.github.io/booking-engine/?lang=zh-Hant)
+[觀看示範影片](https://nc-s.github.io/booking-engine/?lang=zh-Hant) · [工程筆記](https://nc-s.github.io/?lang=zh-Hant#inside-booking "版本核對與重試如何避免重複預約")
 
 ### [3D Model Viewer](https://nc-s.github.io/model-viewer/?lang=zh-Hant)
 
-旋轉並拆解機械鍵軸，從線框檢視零件的幾何結構，再比較不同表面材質的光影。
+影片展示機械鍵軸的旋轉和拆解過程，從線框檢視零件的幾何結構，再比較不同表面材質的光影。
 
-[觀看示範影片](https://nc-s.github.io/model-viewer/?lang=zh-Hant)
+[觀看示範影片](https://nc-s.github.io/model-viewer/?lang=zh-Hant) · [工程筆記](https://nc-s.github.io/?lang=zh-Hant#inside-model "繪圖引擎如何拆解零件與比較材質")
 
 <h2>
   <a href="https://nc-s.github.io/?lang=zh-Hant#expertise"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/expertise-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/expertise-light.svg?v=2" width="351" alt="技術專長"></picture></a>
 </h2>
 
-<p><a href="https://nc-s.github.io/?lang=zh-Hant#expertise"><picture>  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-zh-mobile.svg?v=5" />  <img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-zh.svg?v=5" alt="開發與創作工具 · Codex, Cursor, Claude Code, VS Code, n8n, Python, React Native, Expo, TypeScript, Expo Router, Xcode and iOS Simulator, React, Vue, Vite, Node.js, FastAPI, PHP, Laravel, CodeIgniter, SQL Server, PostgreSQL, MySQL, MariaDB, AWS EC2, KMS, RDS, Docker, Playwright, Blender, Live2D, VTube Studio, ComfyUI, ControlNet, OpenPose, Figma, Rust, C++, Raspberry Pi, LoRa, Sigfox, AVR and ARM"></picture></a>
+<p><a href="https://nc-s.github.io/?lang=zh-Hant#expertise"><picture>  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-zh-mobile.svg?v=6" />  <img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-zh.svg?v=6" alt="開發與創作工具 · Codex, Cursor, Claude Code, VS Code, n8n, Python, React Native, Expo, TypeScript, Expo Router, Xcode, iOS, Android, React, Vue, Vite, Node.js, FastAPI, PHP, Laravel, CodeIgniter, SQL Server, PostgreSQL, MySQL, MariaDB, AWS EC2, KMS, RDS, Docker, Playwright, Blender, Live2D, VTube Studio, ComfyUI, ControlNet, OpenPose, Figma, Rust, C++, Raspberry Pi, LoRa, Sigfox, AVR and ARM"></picture></a>
 </p>
 
 <details>
 <summary><strong>工作經驗</strong></summary>
 
-- [**流動應用**](https://nc-s.github.io/?lang=zh-Hant#skill-mobile) · 用 React Native、TypeScript、Expo 和 Expo Router 開發中英文手機應用，並透過 Google Play 發布內測版。
+- [**流動應用**](https://nc-s.github.io/?lang=zh-Hant#skill-mobile) · 用 React Native、TypeScript、Expo 和 Expo Router 開發 iOS 和 Android 雙語應用，並以 Xcode 處理 iOS 開發。
 - [**網頁**](https://nc-s.github.io/?lang=zh-Hant#skill-web)與[**資料庫**](https://nc-s.github.io/?lang=zh-Hant#skill-data) · 以 Vue、PHP、Laravel 和 CodeIgniter 開發網頁系統，編寫 SQL Server 預存程序和回歸測試，檢查資料完整性。
-- [**雲端**](https://nc-s.github.io/?lang=zh-Hant#skill-cloud)與[**整合**](https://nc-s.github.io/?lang=zh-Hant#skill-backend) · 有 AWS EC2、RDS 和 KMS 的實作經驗，亦曾整合 Google Calendar、Microsoft Graph、FCM 和 Expo 推送通知。
-- [**測試與品質保證**](https://nc-s.github.io/?lang=zh-Hant#skill-testing) · 以 Playwright 測試網頁，在 Android 真機及 iOS 模擬器上核對流動介面。
+- [**雲端**](https://nc-s.github.io/?lang=zh-Hant#skill-cloud)與[**整合**](https://nc-s.github.io/?lang=zh-Hant#skill-backend) · 在 Amazon EC2 部署 Node.js API，使用 Amazon RDS for PostgreSQL 和 AWS KMS。曾整合 Google Calendar、Microsoft Graph、XGate SMS、FCM 和 Expo 推送通知。
+- [**測試與品質保證**](https://nc-s.github.io/?lang=zh-Hant#skill-testing) · 以 Playwright 測試網頁操作流程，檢查 iOS 和 Android 的介面，並為業務規則編寫回歸測試。
 
 </details>
 

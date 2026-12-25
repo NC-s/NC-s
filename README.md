@@ -5,9 +5,9 @@
   <a href="https://nc-s.github.io/?lang=en#about"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-light.svg?v=2" width="173" alt="About Me"></picture></a>
 </h2>
 
-I’m an **Analyst Programmer** based in Hong Kong, specialising in full-stack development for mobile and web.
+I’m an **Analyst Programmer** based in Hong Kong, specialising in full-stack development across mobile, web and cloud.
 
-Recent projects include bilingual apps, workflow automation and integrations with ERP and CRM systems. I help teams define requirements, design APIs and databases, write automated tests and deploy services on AWS.
+Recent projects include a bilingual app for two brands, automated purchasing approvals and CRM tools. My role spans systems analysis, API and database design, AWS deployment and production support.
 
 <h2><a href="https://nc-s.github.io/?lang=en#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-light.svg?v=2" width="317" alt="Featured Projects"></picture></a>
 </h2>
@@ -18,34 +18,34 @@ Simulate a database slowdown across six services. Follow a request through the t
 
 <p><a href="https://nc-s.github.io/system-observatory/?lang=en" target="_blank" rel="noopener noreferrer"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/observatory.svg" alt="System Observatory · Map of six simulated services and their response times"></a></p>
 
-[Try the dashboard](https://nc-s.github.io/system-observatory/?lang=en) · [Guided diagnosis](https://nc-s.github.io/system-observatory/?lang=en#guide) · [Trace waterfall](https://nc-s.github.io/system-observatory/?lang=en#waterfall)
+[Open dashboard](https://nc-s.github.io/system-observatory/?lang=en) · [Guided diagnosis](https://nc-s.github.io/system-observatory/?lang=en#guide) · [Trace waterfall](https://nc-s.github.io/system-observatory/?lang=en#waterfall) · [Engineering Notes](https://nc-s.github.io/?lang=en#inside-observatory "Why total time can hide the bottleneck")
 
 ### [Booking Engine](https://nc-s.github.io/booking-engine/?lang=en)
 
-Several guests try to book the last available slot. The audit trail shows which request succeeded, what happened on retry and how the system handled a failed write.
+In this simulation, several guests try to book the last available slot. The audit trail shows which request succeeded, what happened on retry and how the system handled a failed write.
 
-[Watch the walkthrough](https://nc-s.github.io/booking-engine/?lang=en)
+[Watch the walkthrough](https://nc-s.github.io/booking-engine/?lang=en) · [Engineering Notes](https://nc-s.github.io/?lang=en#inside-booking "How version checks and retries protect a booking")
 
 ### [3D Model Viewer](https://nc-s.github.io/model-viewer/?lang=en)
 
 A mechanical key switch comes apart in a software renderer. Wireframes reveal the geometry of each part before the view switches to a comparison of surface finishes.
 
-[Watch the walkthrough](https://nc-s.github.io/model-viewer/?lang=en)
+[Watch the walkthrough](https://nc-s.github.io/model-viewer/?lang=en) · [Engineering Notes](https://nc-s.github.io/?lang=en#inside-model "How the renderer separates parts and compares finishes")
 
 <h2>
   <a href="https://nc-s.github.io/?lang=en#expertise"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/expertise-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/expertise-light.svg?v=2" width="351" alt="Technical Expertise"></picture></a>
 </h2>
 
-<p><a href="https://nc-s.github.io/?lang=en#expertise"><picture>  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-mobile.svg?v=5" />  <img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools.svg?v=5" alt="My toolkit · Codex, Cursor, Claude Code, VS Code, n8n, Python, React Native, Expo, TypeScript, Expo Router, Xcode and iOS Simulator, React, Vue, Vite, Node.js, FastAPI, PHP, Laravel, CodeIgniter, SQL Server, PostgreSQL, MySQL, MariaDB, AWS EC2, KMS, RDS, Docker, Playwright, Blender, Live2D, VTube Studio, ComfyUI, ControlNet, OpenPose, Figma, Rust, C++, Raspberry Pi, LoRa, Sigfox, AVR and ARM"></picture></a>
+<p><a href="https://nc-s.github.io/?lang=en#expertise"><picture>  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-mobile.svg?v=6" />  <img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools.svg?v=6" alt="My toolkit · Codex, Cursor, Claude Code, VS Code, n8n, Python, React Native, Expo, TypeScript, Expo Router, Xcode, iOS, Android, React, Vue, Vite, Node.js, FastAPI, PHP, Laravel, CodeIgniter, SQL Server, PostgreSQL, MySQL, MariaDB, AWS EC2, KMS, RDS, Docker, Playwright, Blender, Live2D, VTube Studio, ComfyUI, ControlNet, OpenPose, Figma, Rust, C++, Raspberry Pi, LoRa, Sigfox, AVR and ARM"></picture></a>
 </p>
 
 <details>
 <summary><strong>Professional work</strong></summary>
 
-- [**Mobile**](https://nc-s.github.io/?lang=en#skill-mobile) · Bilingual apps with React Native, TypeScript, Expo and Expo Router. Android builds go to testers through Google Play internal testing.
+- [**Mobile**](https://nc-s.github.io/?lang=en#skill-mobile) · A bilingual app for iOS and Android built with React Native, TypeScript, Expo and Expo Router. Xcode supports the iOS workflow.
 - [**Web**](https://nc-s.github.io/?lang=en#skill-web) and [**data**](https://nc-s.github.io/?lang=en#skill-data) · Vue and PHP applications for purchasing, invoicing and inventory, backed by Laravel and CodeIgniter. SQL Server stored procedures enforce business rules, with regression tests covering changes to stock records.
-- [**Cloud**](https://nc-s.github.io/?lang=en#skill-cloud) and [**integrations**](https://nc-s.github.io/?lang=en#skill-backend) · Node.js APIs on Amazon EC2, PostgreSQL on Amazon RDS and key management with AWS KMS. Integrations include Google Calendar, Microsoft Graph, FCM and Expo push notifications.
-- [**Testing & QA**](https://nc-s.github.io/?lang=en#skill-testing) · Playwright tests cover browser workflows. Mobile layout checks run on Android devices and in the iOS Simulator.
+- [**Cloud**](https://nc-s.github.io/?lang=en#skill-cloud) and [**integrations**](https://nc-s.github.io/?lang=en#skill-backend) · Node.js APIs on Amazon EC2, PostgreSQL on Amazon RDS and key management with AWS KMS. Integrations include Google Calendar, Microsoft Graph, XGate SMS, FCM and Expo push notifications.
+- [**Testing & QA**](https://nc-s.github.io/?lang=en#skill-testing) · Playwright tests cover browser workflows. Regression tests check business rules, and layout checks cover both iOS and Android.
 
 </details>
 
