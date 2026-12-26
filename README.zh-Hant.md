@@ -22,21 +22,21 @@
 
 ### [SQL Query Visualiser](https://nc-s.github.io/sql-query-visualiser/?lang=zh-Hant&scenario=lookup&min=910&section=compare&planA=narrow&planB=covered)
 
-兩個 SQL Server 2022 執行計劃都傳回相同的 712 筆訂單。非覆蓋索引需要 **717 次邏輯讀取**，覆蓋索引只需 **6 次**。比較回表的成本，再看看最佳化器會自行選擇哪個方案。
+這個 SQL Server 2022 實驗分別指定兩個索引，查出相同的 712 筆訂單。非覆蓋索引錄得 **717 次邏輯讀取**，覆蓋索引錄得 **6 次**。移除索引提示後，最佳化器亦選用了覆蓋索引。
 
-[比較執行計劃](https://nc-s.github.io/sql-query-visualiser/?lang=zh-Hant&scenario=lookup&min=910&section=compare&planA=narrow&planB=covered) · [工程筆記](https://nc-s.github.io/?lang=zh-Hant#inside-sql)
+[比較執行計劃](https://nc-s.github.io/sql-query-visualiser/?lang=zh-Hant&scenario=lookup&min=910&section=compare&planA=narrow&planB=covered) · [工程筆記](https://nc-s.github.io/?lang=zh-Hant#inside-sql) · [重現實驗](https://github.com/NC-s/sql-query-visualiser/blob/main/sql/verify-910.sql)
 
 ### [Transaction Playground](https://nc-s.github.io/transaction-playground/?lang=zh-Hant&scenario=compensation&strategy=refund-lost&recovery=crashed&step=5)
 
 顧客已付款 40 美元，訂票卻失敗了。重新啟動工作程序，找回遺漏的退款工作，再處理支付服務商回應遺失的情況。模擬結果為**兩次請求、一次退款**。
 
-[接手故障訂單](https://nc-s.github.io/transaction-playground/?lang=zh-Hant&scenario=compensation&strategy=refund-lost&recovery=crashed&step=5) · [21 組 PostgreSQL 驗證](https://github.com/NC-s/NC-s.github.io/blob/main/docs/demos/postgres-17.txt)
+[接手故障訂單](https://nc-s.github.io/transaction-playground/?lang=zh-Hant&scenario=compensation&strategy=refund-lost&recovery=crashed&step=5) · [21 組 PostgreSQL 驗證](https://github.com/NC-s/NC-s.github.io/blob/main/docs/demos/postgres-17.txt) · [對帳測試程式](https://github.com/NC-s/transaction-playground/blob/main/tests/postgres.py)
 
 <details>
 <summary><strong>更多互動作品</strong></summary>
 
 - [Cloud Architecture Explorer](https://nc-s.github.io/cloud-architecture-explorer/?lang=zh-Hant&architecture=ha&demand=280&initial=2) · 模擬每秒 280 個請求，觀察執行個體預熱期間的可用容量及成本。
-- [Booking Engine](https://nc-s.github.io/booking-engine/?lang=zh-Hant#conflict) · 切換顧客和職員視角，取消預約後為下一位候補顧客保留時段 60 秒。
+- [Booking Engine](https://nc-s.github.io/booking-engine/?lang=zh-Hant#conflict) · 切換顧客和職員視角，取消預約後為下一位候補顧客保留時段 60 秒。[查看預約邏輯](https://github.com/NC-s/booking-engine/blob/main/engine.js)
 - [觀看預約示範影片](https://nc-s.github.io/booking-engine/film.html?lang=zh-Hant)
 
 </details>

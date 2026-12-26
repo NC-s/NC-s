@@ -22,21 +22,21 @@ Simulate a database slowdown across six services. Follow a request through the t
 
 ### [SQL Query Visualiser](https://nc-s.github.io/sql-query-visualiser/?lang=en&scenario=lookup&min=910&section=compare&planA=narrow&planB=covered)
 
-Two SQL Server 2022 plans return the same 712 orders. The non-covering index needs **717 logical reads** and the covering index needs **6**. Compare the lookups, then check which plan the optimiser chooses on its own.
+Two SQL Server 2022 queries use index hints to retrieve the same 712 orders. The non-covering index took **717 logical reads** and the covering index took **6**. With no hint, the optimiser chose the covering index.
 
-[Compare plans](https://nc-s.github.io/sql-query-visualiser/?lang=en&scenario=lookup&min=910&section=compare&planA=narrow&planB=covered) · [Engineering notes](https://nc-s.github.io/?lang=en#inside-sql)
+[Compare plans](https://nc-s.github.io/sql-query-visualiser/?lang=en&scenario=lookup&min=910&section=compare&planA=narrow&planB=covered) · [Engineering notes](https://nc-s.github.io/?lang=en#inside-sql) · [Reproduce the experiment](https://github.com/NC-s/sql-query-visualiser/blob/main/sql/verify-910.sql)
 
 ### [Transaction Playground](https://nc-s.github.io/transaction-playground/?lang=en&scenario=compensation&strategy=refund-lost&recovery=crashed&step=5)
 
 A customer pays $40, but the ticket reservation fails. Restart the worker, recover a missing refund and trace what happens when the payment provider loses its reply. The simulation ends with **two requests and one refund**.
 
-[Resume the failed checkout](https://nc-s.github.io/transaction-playground/?lang=en&scenario=compensation&strategy=refund-lost&recovery=crashed&step=5) · [21 PostgreSQL checks](https://github.com/NC-s/NC-s.github.io/blob/main/docs/demos/postgres-17.txt)
+[Resume the failed checkout](https://nc-s.github.io/transaction-playground/?lang=en&scenario=compensation&strategy=refund-lost&recovery=crashed&step=5) · [21 PostgreSQL checks](https://github.com/NC-s/NC-s.github.io/blob/main/docs/demos/postgres-17.txt) · [Reconciliation tests](https://github.com/NC-s/transaction-playground/blob/main/tests/postgres.py)
 
 <details>
 <summary><strong>More interactive projects</strong></summary>
 
 - [Cloud Architecture Explorer](https://nc-s.github.io/cloud-architecture-explorer/?lang=en&architecture=ha&demand=280&initial=2) · Send 280 requests per second and watch capacity grow as instances warm up. The example uses simulated traffic and costs.
-- [Booking Engine](https://nc-s.github.io/booking-engine/?lang=en#conflict) · Switch between guest and staff views. Cancel a reservation and offer the slot to the next guest for 60 seconds.
+- [Booking Engine](https://nc-s.github.io/booking-engine/?lang=en#conflict) · Switch between guest and staff views. Cancel a reservation and offer the slot to the next guest for 60 seconds. [View the booking logic](https://github.com/NC-s/booking-engine/blob/main/engine.js)
 - [Watch the booking walkthrough](https://nc-s.github.io/booking-engine/film.html?lang=en)
 
 </details>
