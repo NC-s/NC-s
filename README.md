@@ -12,40 +12,31 @@ Recent projects include a bilingual app for two brands, automated purchasing app
 <h2><a href="https://nc-s.github.io/?lang=en#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-light.svg?v=2" width="317" alt="Featured Projects"></picture></a>
 </h2>
 
-### [System Observatory](https://nc-s.github.io/system-observatory/?lang=en#guide)
+### [System Observatory](https://nc-s.github.io/system-observatory/?lang=en)
 
 Simulate a database slowdown across six services. Follow a request through the trace waterfall, compare P50, P95 and P99 latency, then replay the incident.
 
-<p><a href="https://nc-s.github.io/system-observatory/?lang=en#guide" target="_blank" rel="noopener noreferrer"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/observatory.svg" alt="System Observatory · Map of six simulated services and their response times"></a></p>
+<p><a href="https://nc-s.github.io/system-observatory/?lang=en" target="_blank" rel="noopener noreferrer"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/observatory.svg" alt="System Observatory · Map of six simulated services and their response times"></a></p>
 
 [Open dashboard](https://nc-s.github.io/system-observatory/?lang=en) · [Guided diagnosis](https://nc-s.github.io/system-observatory/?lang=en#guide) · [Trace waterfall](https://nc-s.github.io/system-observatory/?lang=en#waterfall) · [Engineering Notes](https://nc-s.github.io/?lang=en#inside-observatory "Why total time can hide the bottleneck")
 
-### [SQL Query Visualiser](https://nc-s.github.io/sql-query-visualiser/?lang=en&scenario=lookup&min=910&section=compare&planA=narrow&planB=covered)
+### [Booking Engine](https://nc-s.github.io/booking-engine/?lang=en)
 
-Two SQL Server 2022 queries use index hints to retrieve the same 712 orders. The non-covering index took **717 logical reads** and the covering index took **6**. With no hint, the optimiser chose the covering index.
+In this simulation, several guests try to book the last available slot. The audit trail shows which request succeeded, what happened on retry and how the system handled a failed write.
 
-[Compare plans](https://nc-s.github.io/sql-query-visualiser/?lang=en&scenario=lookup&min=910&section=compare&planA=narrow&planB=covered) · [Engineering notes](https://nc-s.github.io/?lang=en#inside-sql) · [Reproduce the experiment](https://github.com/NC-s/sql-query-visualiser/blob/main/sql/verify-910.sql)
+[Watch the walkthrough](https://nc-s.github.io/booking-engine/?lang=en) · [Engineering Notes](https://nc-s.github.io/?lang=en#inside-booking "How version checks and retries protect a booking")
 
-### [Transaction Playground](https://nc-s.github.io/transaction-playground/?lang=en&scenario=compensation&strategy=refund-lost&recovery=crashed&step=5)
+### [3D Model Viewer](https://nc-s.github.io/model-viewer/?lang=en)
 
-A customer pays $40, but the ticket reservation fails. Restart the worker, recover a missing refund and trace what happens when the payment provider loses its reply. The simulation ends with **two requests and one refund**.
+A mechanical key switch comes apart in a software renderer. Wireframes reveal the geometry of each part before the view switches to a comparison of surface finishes.
 
-[Resume the failed checkout](https://nc-s.github.io/transaction-playground/?lang=en&scenario=compensation&strategy=refund-lost&recovery=crashed&step=5) · [21 PostgreSQL checks](https://github.com/NC-s/NC-s.github.io/blob/main/docs/demos/postgres-17.txt) · [Reconciliation tests](https://github.com/NC-s/transaction-playground/blob/main/tests/postgres.py)
-
-<details>
-<summary><strong>More interactive projects</strong></summary>
-
-- [Cloud Architecture Explorer](https://nc-s.github.io/cloud-architecture-explorer/?lang=en&architecture=ha&demand=280&initial=2) · Send 280 requests per second and watch capacity grow as instances warm up. The example uses simulated traffic and costs.
-- [Booking Engine](https://nc-s.github.io/booking-engine/?lang=en#conflict) · Switch between guest and staff views. Cancel a reservation and offer the slot to the next guest for 60 seconds. [View the booking logic](https://github.com/NC-s/booking-engine/blob/main/engine.js)
-- [Watch the booking walkthrough](https://nc-s.github.io/booking-engine/film.html?lang=en)
-
-</details>
+[Watch the walkthrough](https://nc-s.github.io/model-viewer/?lang=en) · [Engineering Notes](https://nc-s.github.io/?lang=en#inside-model "How the renderer separates parts and compares finishes")
 
 <h2>
   <a href="https://nc-s.github.io/?lang=en#expertise"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/expertise-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/expertise-light.svg?v=2" width="351" alt="Technical Expertise"></picture></a>
 </h2>
 
-<p><a href="https://nc-s.github.io/?lang=en#expertise"><picture>  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-mobile.svg?v=7" />  <img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools.svg?v=7" alt="Backend, mobile, databases and tools · React Native, Expo, TypeScript, Expo Router, Xcode, iOS, Android, React, Vue, Vite, Node.js, FastAPI, PHP, Laravel, CodeIgniter, SQL Server, PostgreSQL, MySQL, MariaDB, AWS EC2, KMS, RDS, Docker, Playwright, Blender, Live2D, VTube Studio, ComfyUI, ControlNet, OpenPose, Figma, Rust, C++, Raspberry Pi, LoRa, Sigfox, AVR, ARM, VS Code, n8n, Python, Codex, Cursor and Claude Code"></picture></a>
+<p><a href="https://nc-s.github.io/?lang=en#expertise"><picture>  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-mobile.svg?v=6" />  <img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools.svg?v=6" alt="My toolkit · Codex, Cursor, Claude Code, VS Code, n8n, Python, React Native, Expo, TypeScript, Expo Router, Xcode, iOS, Android, React, Vue, Vite, Node.js, FastAPI, PHP, Laravel, CodeIgniter, SQL Server, PostgreSQL, MySQL, MariaDB, AWS EC2, KMS, RDS, Docker, Playwright, Blender, Live2D, VTube Studio, ComfyUI, ControlNet, OpenPose, Figma, Rust, C++, Raspberry Pi, LoRa, Sigfox, AVR and ARM"></picture></a>
 </p>
 
 <details>
@@ -76,7 +67,7 @@ A customer pays $40, but the ticket reservation fails. Restart the worker, recov
 <h2><a href="https://nc-s.github.io/?lang=en#lab"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/lab-dark.svg" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/lab-light.svg" width="208" alt="Harbour Lab"></picture></a>
 </h2>
 
-See a mechanical switch come apart in the [3D Model Viewer](https://nc-s.github.io/model-viewer/?lang=en), then explore eight interactive experiments in graphics, motion, sound and interface design.
+Eight interactive experiments in graphics, motion, sound and interface design.
 
 <p>
   <a href="https://nc-s.github.io/rain.html?lang=en"><img width="24%" src="https://nc-s.github.io/covers/rain.png" alt="Harbour Rain"></a>
