@@ -12,31 +12,40 @@
 <h2><a href="https://nc-s.github.io/?lang=zh-Hant#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-light.svg?v=2" width="317" alt="精選工程作品"></picture></a>
 </h2>
 
-### [System Observatory](https://nc-s.github.io/system-observatory/?lang=zh-Hant)
+### [System Observatory](https://nc-s.github.io/system-observatory/?lang=zh-Hant#guide)
 
 模擬一次資料庫查詢延遲，在六個服務間追蹤請求，對照 P50、P95 和 P99，再重播事故，找出系統恢復的時間。
 
-<p><a href="https://nc-s.github.io/system-observatory/?lang=zh-Hant" target="_blank" rel="noopener noreferrer"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/observatory.svg" alt="System Observatory · 六個模擬服務的拓撲和延遲圖"></a></p>
+<p><a href="https://nc-s.github.io/system-observatory/?lang=zh-Hant#guide" target="_blank" rel="noopener noreferrer"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/observatory.svg" alt="System Observatory · 六個模擬服務的拓撲和延遲圖"></a></p>
 
 [試用儀表板](https://nc-s.github.io/system-observatory/?lang=zh-Hant) · [故障排查導覽](https://nc-s.github.io/system-observatory/?lang=zh-Hant#guide) · [追蹤瀑布圖](https://nc-s.github.io/system-observatory/?lang=zh-Hant#waterfall) · [工程筆記](https://nc-s.github.io/?lang=zh-Hant#inside-observatory "怎樣從總耗時找出瓶頸")
 
-### [Booking Engine](https://nc-s.github.io/booking-engine/?lang=zh-Hant)
+### [SQL Query Visualiser](https://nc-s.github.io/sql-query-visualiser/?lang=zh-Hant&scenario=lookup&min=910&section=compare&planA=narrow&planB=covered)
 
-影片模擬多位顧客同時預約最後一個時段。從操作紀錄可以看到誰成功預約、重送請求的結果，以及首次寫入失敗後的回滾過程。
+兩個 SQL Server 2022 執行計劃都傳回相同的 712 筆訂單。非覆蓋索引需要 **717 次邏輯讀取**，覆蓋索引只需 **6 次**。比較回表的成本，再看看最佳化器會自行選擇哪個方案。
 
-[觀看示範影片](https://nc-s.github.io/booking-engine/?lang=zh-Hant) · [工程筆記](https://nc-s.github.io/?lang=zh-Hant#inside-booking "版本核對與重試如何避免重複預約")
+[比較執行計劃](https://nc-s.github.io/sql-query-visualiser/?lang=zh-Hant&scenario=lookup&min=910&section=compare&planA=narrow&planB=covered) · [工程筆記](https://nc-s.github.io/?lang=zh-Hant#inside-sql)
 
-### [3D Model Viewer](https://nc-s.github.io/model-viewer/?lang=zh-Hant)
+### [Transaction Playground](https://nc-s.github.io/transaction-playground/?lang=zh-Hant&scenario=compensation&strategy=refund-lost&recovery=crashed&step=5)
 
-影片展示機械鍵軸的旋轉和拆解過程，從線框檢視零件的幾何結構，再比較不同表面材質的光影。
+顧客已付款 40 美元，訂票卻失敗了。重新啟動工作程序，找回遺漏的退款工作，再處理支付服務商回應遺失的情況。模擬結果為**兩次請求、一次退款**。
 
-[觀看示範影片](https://nc-s.github.io/model-viewer/?lang=zh-Hant) · [工程筆記](https://nc-s.github.io/?lang=zh-Hant#inside-model "繪圖引擎如何拆解零件與比較材質")
+[接手故障訂單](https://nc-s.github.io/transaction-playground/?lang=zh-Hant&scenario=compensation&strategy=refund-lost&recovery=crashed&step=5) · [21 組 PostgreSQL 驗證](https://github.com/NC-s/NC-s.github.io/blob/main/docs/demos/postgres-17.txt)
+
+<details>
+<summary><strong>更多互動作品</strong></summary>
+
+- [Cloud Architecture Explorer](https://nc-s.github.io/cloud-architecture-explorer/?lang=zh-Hant&architecture=ha&demand=280&initial=2) · 模擬每秒 280 個請求，觀察執行個體預熱期間的可用容量及成本。
+- [Booking Engine](https://nc-s.github.io/booking-engine/?lang=zh-Hant#conflict) · 切換顧客和職員視角，取消預約後為下一位候補顧客保留時段 60 秒。
+- [觀看預約示範影片](https://nc-s.github.io/booking-engine/film.html?lang=zh-Hant)
+
+</details>
 
 <h2>
   <a href="https://nc-s.github.io/?lang=zh-Hant#expertise"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/expertise-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/expertise-light.svg?v=2" width="351" alt="技術專長"></picture></a>
 </h2>
 
-<p><a href="https://nc-s.github.io/?lang=zh-Hant#expertise"><picture>  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-zh-mobile.svg?v=6" />  <img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-zh.svg?v=6" alt="開發與創作工具 · Codex, Cursor, Claude Code, VS Code, n8n, Python, React Native, Expo, TypeScript, Expo Router, Xcode, iOS, Android, React, Vue, Vite, Node.js, FastAPI, PHP, Laravel, CodeIgniter, SQL Server, PostgreSQL, MySQL, MariaDB, AWS EC2, KMS, RDS, Docker, Playwright, Blender, Live2D, VTube Studio, ComfyUI, ControlNet, OpenPose, Figma, Rust, C++, Raspberry Pi, LoRa, Sigfox, AVR and ARM"></picture></a>
+<p><a href="https://nc-s.github.io/?lang=zh-Hant#expertise"><picture>  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-zh-mobile.svg?v=7" />  <img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/tools-zh.svg?v=7" alt="後端、流動應用、資料庫及開發工具 · React Native, Expo, TypeScript, Expo Router, Xcode, iOS, Android, React, Vue, Vite, Node.js, FastAPI, PHP, Laravel, CodeIgniter, SQL Server, PostgreSQL, MySQL, MariaDB, AWS EC2, KMS, RDS, Docker, Playwright, Blender, Live2D, VTube Studio, ComfyUI, ControlNet, OpenPose, Figma, Rust, C++, Raspberry Pi, LoRa, Sigfox, AVR, ARM, VS Code, n8n, Python, Codex, Cursor and Claude Code"></picture></a>
 </p>
 
 <details>
@@ -67,7 +76,7 @@
 <h2><a href="https://nc-s.github.io/?lang=zh-Hant#lab"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/lab-dark.svg" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/lab-light.svg" width="208" alt="互動實驗室"></picture></a>
 </h2>
 
-八個探索圖像、動態、聲音和介面設計的互動實驗。
+[3D Model Viewer](https://nc-s.github.io/model-viewer/?lang=zh-Hant) 展示機械鍵軸的分解和線框繪圖。下方另有八個圖像、動態、聲音和介面設計實驗。
 
 <p>
   <a href="https://nc-s.github.io/rain.html?lang=zh-Hant"><img width="24%" src="https://nc-s.github.io/covers/rain.png" alt="維港雨景"></a>
