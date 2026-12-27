@@ -5,32 +5,32 @@
   <a href="https://nc-s.github.io/?lang=zh-Hant#about"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-light.svg?v=2" width="173" alt="關於我"></picture></a>
 </h2>
 
-我在香港任職**系統分析程式員**，負責設計 API 和資料庫、開發手機應用和網頁系統，並提供上線後支援。
+我在香港任職**系統分析程式員**，負責手機應用、網頁系統與雲端服務的全端開發。
 
-我為兩個品牌開發雙語預約 App。兩個品牌共用一套 API，顧客在任何一方預約，都會計入同一個限額。在採購系統中，我設計了多級審批流程，讓修改後的採購單重新送審，同時保留歷次審批紀錄。
+近期項目包括支援兩個品牌的雙語手機應用、採購審批自動化及 CRM 工具。工作涵蓋系統分析、API 和資料庫設計、AWS 部署及上線後支援。
 
 <h2><a href="https://nc-s.github.io/?lang=zh-Hant#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-light.svg?v=2" width="317" alt="精選工程作品"></picture></a>
 </h2>
 
 ### [System Observatory](https://nc-s.github.io/system-observatory/?lang=zh-Hant#guide)
 
-登入正常，下單卻變慢了。在六個模擬服務中，沿着 `POST /v1/orders` 追蹤 Gateway、Checkout 和 Postgres。比較各服務扣除下游等待後的耗時，找出延遲源頭。
+模擬一次資料庫查詢延遲，在六個服務間追蹤請求，對照 P50、P95 和 P99，再重播事故，找出系統恢復的時間。
 
 <p><a href="https://nc-s.github.io/system-observatory/?lang=zh-Hant#guide" target="_blank" rel="noopener noreferrer"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/observatory.svg" alt="System Observatory · 六個模擬服務的拓撲和延遲圖"></a></p>
 
-[故障排查導覽](https://nc-s.github.io/system-observatory/?lang=zh-Hant#guide) · [工程筆記](https://nc-s.github.io/?lang=zh-Hant#inside-observatory "怎樣從總耗時找出瓶頸") · [追蹤選取測試](https://github.com/NC-s/NC-s.github.io/blob/main/system-observatory/tests/guide.test.cjs)
+[試用儀表板](https://nc-s.github.io/system-observatory/?lang=zh-Hant) · [故障排查導覽](https://nc-s.github.io/system-observatory/?lang=zh-Hant#guide) · [追蹤瀑布圖](https://nc-s.github.io/system-observatory/?lang=zh-Hant#waterfall) · [工程筆記](https://nc-s.github.io/?lang=zh-Hant#inside-observatory "怎樣從總耗時找出瓶頸")
 
-### [SQL Query Visualiser](https://nc-s.github.io/sql-query-visualiser/?lang=zh-Hant&scenario=lookup&min=910&section=compare&planA=narrow&planB=covered&control=1)
+### [SQL Query Visualiser](https://nc-s.github.io/sql-query-visualiser/?lang=zh-Hant&scenario=lookup&min=910&section=compare&planA=narrow&planB=covered)
 
-同樣查出 712 筆訂單，只有非覆蓋索引時，SQL Server 2022 選擇掃描全表，錄得 **90 次邏輯讀取**。加入覆蓋索引後降至 **6 次**。強制使用原本的索引，才會因逐筆回表而讀取 **717 次**。
+這個 SQL Server 2022 實驗分別指定兩個索引，查出相同的 712 筆訂單。非覆蓋索引錄得 **717 次邏輯讀取**，覆蓋索引錄得 **6 次**。移除索引提示後，最佳化器亦選用了覆蓋索引。
 
-[比較執行計劃](https://nc-s.github.io/sql-query-visualiser/?lang=zh-Hant&scenario=lookup&min=910&section=compare&planA=narrow&planB=covered&control=1) · [工程筆記](https://nc-s.github.io/?lang=zh-Hant#inside-sql) · [重現實驗](https://github.com/NC-s/sql-query-visualiser/blob/main/sql/verify-910-control.sql)
+[比較執行計劃](https://nc-s.github.io/sql-query-visualiser/?lang=zh-Hant&scenario=lookup&min=910&section=compare&planA=narrow&planB=covered) · [工程筆記](https://nc-s.github.io/?lang=zh-Hant#inside-sql) · [重現實驗](https://github.com/NC-s/sql-query-visualiser/blob/main/sql/verify-910.sql)
 
 ### [Transaction Playground](https://nc-s.github.io/transaction-playground/?lang=zh-Hant&scenario=compensation&strategy=refund-lost&recovery=crashed&step=5)
 
-顧客付了 40 美元，卻沒有收到門票。訂單狀態未明時，工作程序會等候確認。確認訂單已取消後，即使退款回應遺失，也能用同一個識別碼重試。模擬支付服務商收到**兩次請求，只退款一次**。
+顧客已付款 40 美元，訂票卻失敗了。重新啟動工作程序，找回遺漏的退款工作，再處理支付服務商回應遺失的情況。模擬結果為**兩次請求、一次退款**。
 
-[接手故障訂單](https://nc-s.github.io/transaction-playground/?lang=zh-Hant&scenario=compensation&strategy=refund-lost&recovery=crashed&step=5) · [試試取消狀態未明的情境](https://nc-s.github.io/transaction-playground/?lang=zh-Hant&scenario=compensation&strategy=refund-lost&recovery=before-cancel&step=5) · [25 組 PostgreSQL 驗證](https://github.com/NC-s/NC-s.github.io/blob/main/docs/demos/postgres-17.txt) · [對帳測試程式](https://github.com/NC-s/transaction-playground/blob/main/tests/postgres.py)
+[接手故障訂單](https://nc-s.github.io/transaction-playground/?lang=zh-Hant&scenario=compensation&strategy=refund-lost&recovery=crashed&step=5) · [21 組 PostgreSQL 驗證](https://github.com/NC-s/NC-s.github.io/blob/main/docs/demos/postgres-17.txt) · [對帳測試程式](https://github.com/NC-s/transaction-playground/blob/main/tests/postgres.py)
 
 <details>
 <summary><strong>更多互動作品</strong></summary>
@@ -51,10 +51,10 @@
 <details>
 <summary><strong>工作經驗</strong></summary>
 
-- [**流動應用**](https://nc-s.github.io/?lang=zh-Hant#skill-mobile) · 用 React Native、Expo 和 TypeScript 開發 iOS 和 Android 的二維碼報到及改期功能，透過共用的 Node.js API 檢查時段衝突。
-- [**網頁**](https://nc-s.github.io/?lang=zh-Hant#skill-web)與[**資料庫**](https://nc-s.github.io/?lang=zh-Hant#skill-data) · 以 Vue、PHP、Laravel 和 CodeIgniter 開發採購、開票及客戶管理功能。為庫存變更編寫 19 個 SQL Server 回歸測試情境，涵蓋移除項目及重試。
-- [**雲端**](https://nc-s.github.io/?lang=zh-Hant#skill-cloud)與[**整合**](https://nc-s.github.io/?lang=zh-Hant#skill-backend) · 在用戶驗收測試環境以 EC2 部署預約 API，並使用 RDS for PostgreSQL。預約日程、電郵和推送通知分別整合 Google Calendar、Microsoft Graph 和 FCM。
-- [**測試與品質保證**](https://nc-s.github.io/?lang=zh-Hant#skill-testing) · 以 Playwright 測試網頁操作流程，並透過 Google Play 內部測試及 iOS 模擬器驗證手機應用。
+- [**流動應用**](https://nc-s.github.io/?lang=zh-Hant#skill-mobile) · 用 React Native、TypeScript、Expo 和 Expo Router 開發 iOS 和 Android 雙語應用，並以 Xcode 處理 iOS 開發。
+- [**網頁**](https://nc-s.github.io/?lang=zh-Hant#skill-web)與[**資料庫**](https://nc-s.github.io/?lang=zh-Hant#skill-data) · 以 Vue、PHP、Laravel 和 CodeIgniter 開發網頁系統，編寫 SQL Server 預存程序和回歸測試，檢查資料完整性。
+- [**雲端**](https://nc-s.github.io/?lang=zh-Hant#skill-cloud)與[**整合**](https://nc-s.github.io/?lang=zh-Hant#skill-backend) · 在 Amazon EC2 部署 Node.js API，使用 Amazon RDS for PostgreSQL 和 AWS KMS。曾整合 Google Calendar、Microsoft Graph、XGate SMS、FCM 和 Expo 推送通知。
+- [**測試與品質保證**](https://nc-s.github.io/?lang=zh-Hant#skill-testing) · 以 Playwright 測試網頁操作流程，檢查 iOS 和 Android 的介面，並為業務規則編寫回歸測試。
 
 </details>
 
