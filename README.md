@@ -5,32 +5,32 @@
   <a href="https://nc-s.github.io/?lang=en#about"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/about-light.svg?v=2" width="173" alt="About Me"></picture></a>
 </h2>
 
-I’m an **Analyst Programmer** based in Hong Kong, specialising in full-stack development across mobile, web and cloud.
+I’m an **Analyst Programmer** in Hong Kong. I design APIs and databases, develop mobile and web applications, and support them in production.
 
-Recent projects include a bilingual app for two brands, automated purchasing approvals and CRM tools. My role spans systems analysis, API and database design, AWS deployment and production support.
+For a bilingual booking app, I put the booking rules in a shared API so that an appointment under one brand counts towards the customer’s limit across both. In purchasing, I built a workflow that sends amended orders back for approval and keeps each decision on record.
 
 <h2><a href="https://nc-s.github.io/?lang=en#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-dark.svg?v=2" /><img src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/featured-light.svg?v=2" width="317" alt="Featured Projects"></picture></a>
 </h2>
 
 ### [System Observatory](https://nc-s.github.io/system-observatory/?lang=en#guide)
 
-Simulate a database slowdown across six services. Follow a request through the trace waterfall, compare P50, P95 and P99 latency, then replay the incident.
+Checkout slows down while sign-in stays healthy. Trace `POST /v1/orders` through Gateway, Checkout and Postgres in a six-service simulation. Compare the time each service spends doing its own work to see where the delay starts.
 
 <p><a href="https://nc-s.github.io/system-observatory/?lang=en#guide" target="_blank" rel="noopener noreferrer"><img width="100%" src="https://raw.githubusercontent.com/NC-s/NC-s/profile/assets/observatory.svg" alt="System Observatory · Map of six simulated services and their response times"></a></p>
 
-[Open dashboard](https://nc-s.github.io/system-observatory/?lang=en) · [Guided diagnosis](https://nc-s.github.io/system-observatory/?lang=en#guide) · [Trace waterfall](https://nc-s.github.io/system-observatory/?lang=en#waterfall) · [Engineering Notes](https://nc-s.github.io/?lang=en#inside-observatory "Why total time can hide the bottleneck")
+[Guided diagnosis](https://nc-s.github.io/system-observatory/?lang=en#guide) · [Engineering Notes](https://nc-s.github.io/?lang=en#inside-observatory "Why total time can hide the bottleneck") · [Trace selection tests](https://github.com/NC-s/NC-s.github.io/blob/main/system-observatory/tests/guide.test.cjs)
 
-### [SQL Query Visualiser](https://nc-s.github.io/sql-query-visualiser/?lang=en&scenario=lookup&min=910&section=compare&planA=narrow&planB=covered)
+### [SQL Query Visualiser](https://nc-s.github.io/sql-query-visualiser/?lang=en&scenario=lookup&min=910&section=compare&planA=narrow&planB=covered&control=1)
 
-Two SQL Server 2022 queries use index hints to retrieve the same 712 orders. The non-covering index took **717 logical reads** and the covering index took **6**. With no hint, the optimiser chose the covering index.
+For the same 712 orders, SQL Server 2022 chose a table scan at **90 logical reads** when only a non-covering index was available. Adding a covering index brought that to **6**. Forcing the first index took **717** because SQL Server had to look up each matching row.
 
-[Compare plans](https://nc-s.github.io/sql-query-visualiser/?lang=en&scenario=lookup&min=910&section=compare&planA=narrow&planB=covered) · [Engineering notes](https://nc-s.github.io/?lang=en#inside-sql) · [Reproduce the experiment](https://github.com/NC-s/sql-query-visualiser/blob/main/sql/verify-910.sql)
+[Compare plans](https://nc-s.github.io/sql-query-visualiser/?lang=en&scenario=lookup&min=910&section=compare&planA=narrow&planB=covered&control=1) · [Engineering notes](https://nc-s.github.io/?lang=en#inside-sql) · [Reproduce the experiment](https://github.com/NC-s/sql-query-visualiser/blob/main/sql/verify-910-control.sql)
 
 ### [Transaction Playground](https://nc-s.github.io/transaction-playground/?lang=en&scenario=compensation&strategy=refund-lost&recovery=crashed&step=5)
 
-A customer pays $40, but the ticket reservation fails. Restart the worker, recover a missing refund and trace what happens when the payment provider loses its reply. The simulation ends with **two requests and one refund**.
+A customer pays $40 but gets no ticket. If the order status is still unknown, the worker waits. Once cancellation is confirmed, it can safely retry the refund with the same key if the provider’s reply goes missing. The simulated provider records **one refund for two requests**.
 
-[Resume the failed checkout](https://nc-s.github.io/transaction-playground/?lang=en&scenario=compensation&strategy=refund-lost&recovery=crashed&step=5) · [21 PostgreSQL checks](https://github.com/NC-s/NC-s.github.io/blob/main/docs/demos/postgres-17.txt) · [Reconciliation tests](https://github.com/NC-s/transaction-playground/blob/main/tests/postgres.py)
+[Resume the failed checkout](https://nc-s.github.io/transaction-playground/?lang=en&scenario=compensation&strategy=refund-lost&recovery=crashed&step=5) · [Try an unconfirmed cancellation](https://nc-s.github.io/transaction-playground/?lang=en&scenario=compensation&strategy=refund-lost&recovery=before-cancel&step=5) · [25 PostgreSQL checks](https://github.com/NC-s/NC-s.github.io/blob/main/docs/demos/postgres-17.txt) · [Reconciliation tests](https://github.com/NC-s/transaction-playground/blob/main/tests/postgres.py)
 
 <details>
 <summary><strong>More interactive projects</strong></summary>
@@ -51,10 +51,10 @@ A customer pays $40, but the ticket reservation fails. Restart the worker, recov
 <details>
 <summary><strong>Professional work</strong></summary>
 
-- [**Mobile**](https://nc-s.github.io/?lang=en#skill-mobile) · A bilingual app for iOS and Android built with React Native, TypeScript, Expo and Expo Router. Xcode supports the iOS workflow.
-- [**Web**](https://nc-s.github.io/?lang=en#skill-web) and [**data**](https://nc-s.github.io/?lang=en#skill-data) · Vue and PHP applications for purchasing, invoicing and inventory, backed by Laravel and CodeIgniter. SQL Server stored procedures enforce business rules, with regression tests covering changes to stock records.
-- [**Cloud**](https://nc-s.github.io/?lang=en#skill-cloud) and [**integrations**](https://nc-s.github.io/?lang=en#skill-backend) · Node.js APIs on Amazon EC2, PostgreSQL on Amazon RDS and key management with AWS KMS. Integrations include Google Calendar, Microsoft Graph, XGate SMS, FCM and Expo push notifications.
-- [**Testing & QA**](https://nc-s.github.io/?lang=en#skill-testing) · Playwright tests cover browser workflows. Regression tests check business rules, and layout checks cover both iOS and Android.
+- [**Mobile**](https://nc-s.github.io/?lang=en#skill-mobile) · Built QR check-in and rescheduling for iOS and Android with React Native, Expo and TypeScript. The shared Node.js API checks for conflicting appointments.
+- [**Web**](https://nc-s.github.io/?lang=en#skill-web) and [**data**](https://nc-s.github.io/?lang=en#skill-data) · Developed purchasing, invoicing and CRM workflows with Vue, PHP, Laravel and CodeIgniter. Wrote 19 SQL Server regression scenarios covering inventory changes, including item removal and retries.
+- [**Cloud**](https://nc-s.github.io/?lang=en#skill-cloud) and [**integrations**](https://nc-s.github.io/?lang=en#skill-backend) · Deployed the booking API on EC2 with PostgreSQL on RDS for user acceptance testing. Integrated Google Calendar for appointments, Microsoft Graph for email and FCM for notifications.
+- [**Testing & QA**](https://nc-s.github.io/?lang=en#skill-testing) · Covered web workflows with Playwright. Tested the mobile app through Google Play internal testing and the iOS Simulator.
 
 </details>
 
